@@ -4897,9 +4897,1515 @@ window.ATLAS_DATA = {
       "title": "法门寺地宫：盛唐之光，佛国之秘",
       "url": "https://www.xinhuanet.com/politics/2019-08/30/c_1124940654.htm",
       "publisher": "新华社，2019-08-30"
+    },
+    {
+      "id": "gq_taizhou_heritage",
+      "title": "第三节 文物保护单位",
+      "url": "https://tzsz.zjtz.gov.cn/art/2019/8/16/art_1229210283_54438148.html",
+      "publisher": "台州史志网"
+    },
+    {
+      "id": "gq_taizhou_temples",
+      "title": "第一节 寺院",
+      "url": "https://tzsz.zjtz.gov.cn/art/2019/7/8/art_1229209005_54437392.html",
+      "publisher": "台州史志网"
+    },
+    {
+      "id": "gq_taizhou_scenic",
+      "title": "第五节 天台景区",
+      "url": "https://tzsz.zjtz.gov.cn/art/2018/12/13/art_1229209654_54440085.html",
+      "publisher": "台州史志网"
+    },
+    {
+      "id": "yq_dangyang",
+      "title": "玉泉山风景名胜区",
+      "url": "https://www.hbdangyang.com/content/show?newsid=1195305",
+      "publisher": "湖北当阳网"
+    },
+    {
+      "id": "yq_hubei_buddhism",
+      "title": "当阳玉泉寺",
+      "url": "https://www.hbsfjxh.cn/article.html?id=6963325950310223872",
+      "publisher": "湖北省佛教协会"
+    },
+    {
+      "id": "sl_zhengzhou_heritage",
+      "title": "〖登封〗少林寺",
+      "url": "https://wwj.zhengzhou.gov.cn/country/3175039.jhtml",
+      "publisher": "郑州市文物局"
+    },
+    {
+      "id": "sl_henan_weather",
+      "title": "嵩山少林寺",
+      "url": "https://www.weather.com.cn/henan/hnzt/ztxw/04/1864307.shtml",
+      "publisher": "中国天气网河南站（中国气象局公共气象服务中心、河南省气象局）"
+    },
+    {
+      "id": "sl_pagoda_forest",
+      "title": "少林寺塔林",
+      "url": "https://www.zhengzhou.gov.cn/view22/6590185.jhtml",
+      "publisher": "郑州市人民政府（来源：郑州市文物局）"
+    },
+    {
+      "id": "ce_xian_history",
+      "title": "大慈恩寺",
+      "url": "https://xadfz.xa.gov.cn/xadq/rwxa/1821383069511815170.html",
+      "publisher": "西安市地方志办公室"
+    },
+    {
+      "id": "ce_shaanxi_buddhism",
+      "title": "唯识宗祖庭大慈恩寺",
+      "url": "https://www.shanxifojiao.com.cn/index.php?a=index&aid=2922&c=View&m=home",
+      "publisher": "陕西省佛教协会"
+    },
+    {
+      "id": "ce_xuanzang_memorial",
+      "title": "大慈恩寺举行玄奘大师圆寂1361周年纪念法会",
+      "url": "https://www.shanxifojiao.com.cn/?a=index&aid=4708&c=View&m=home",
+      "publisher": "陕西省佛教协会（来源：大慈恩寺）"
+    },
+    {
+      "id": "ce_guanyin_ritual",
+      "title": "观音菩萨圣诞日大慈恩寺举办祈福开光法会",
+      "url": "https://www.shanxifojiao.com.cn/?a=index&aid=3249&c=View&m=home",
+      "publisher": "陕西省佛教协会"
+    },
+    {
+      "id": "ce_buddha_birthday",
+      "title": "西安大慈恩寺佛诞日隆重举行浴佛大法会",
+      "url": "https://www.shanxifojiao.com.cn/index.php?a=index&aid=803&c=View&m=home",
+      "publisher": "陕西省佛教协会"
+    },
+    {
+      "id": "dx_shaanxi_buddhism",
+      "title": "密宗祖庭大兴善寺",
+      "url": "https://www.shanxifojiao.com.cn/index.php?a=index&aid=2920&c=View&m=home",
+      "publisher": "陕西省佛教协会"
+    },
+    {
+      "id": "dx_ordaining_site",
+      "title": "陕西省佛教协会2015年第十三届二部僧传戒戒场——大兴善寺、罔极寺",
+      "url": "https://www.shanxifojiao.com.cn/?a=index&aid=1971&c=View&m=home",
+      "publisher": "陕西省佛教协会"
+    },
+    {
+      "id": "dx_japan_visit",
+      "title": "日本天台宗布教师会一行朝拜陕西西安大兴善寺",
+      "url": "https://www.shanxifojiao.com.cn/index.php?a=index&aid=248&c=View&m=home",
+      "publisher": "陕西省佛教协会"
+    },
+    {
+      "id": "dx_buddha_birthday_2024",
+      "title": "恭迎释迦如来圣诞——陕西各寺院举办浴佛祈福法会",
+      "url": "https://www.shanxifojiao.com.cn/index.php?a=index&aid=4459&c=View&m=home",
+      "publisher": "陕西省佛教协会"
+    },
+    {
+      "id": "hs_chinese_times",
+      "title": "寒山寺：一个诗里的地方（《华人时刊》2022年第1期，第76—77页）",
+      "url": "https://www.jstz.gov.cn/magazine/huarenshikan/2022011001.pdf#page=78",
+      "publisher": "江苏统一战线·《华人时刊》"
+    },
+    {
+      "id": "hs_suzhou_history",
+      "title": "情有独钟寒山寺的苏州巡抚程德全",
+      "url": "https://dfzb.suzhou.gov.cn/dfzb/fzxh/200911/966827c427dc42ffa4a78a51c3084dbb.shtml",
+      "publisher": "苏州市地方志编纂委员会办公室"
+    },
+    {
+      "id": "hs_hehe",
+      "title": "秋爽法师：佛教中国化的守正与创新——以寒山寺“和合文化”建设为例",
+      "url": "https://www.jsfj.net/newsinfo/7579687.html",
+      "publisher": "江苏省佛教协会"
+    },
+    {
+      "id": "qx_nanjing_religion",
+      "title": "栖霞寺简介",
+      "url": "https://mzzjj.nanjing.gov.cn/mzzj/njzjgk/njfj/201809/t20180927_1198633.html",
+      "publisher": "南京市民族宗教事务局"
+    },
+    {
+      "id": "qx_nanjing_history",
+      "title": "国庆节专刊｜金陵揽胜之古刹摄山",
+      "url": "https://dfz.nanjing.gov.cn/gzdt/202409/t20240930_4778265.html",
+      "publisher": "南京市地方志工作办公室"
+    },
+    {
+      "id": "js_chinese_temples",
+      "title": "中国名刹：镇江金山寺（第60页）",
+      "url": "https://chiculture.org.hk/sites/mainsite/files/2019-05/20208_zhongguomingsha_pdf_cn.pdf#page=60",
+      "publisher": "中国文化研究院（专题主编：罗哲文；作者：崔勇）"
+    },
+    {
+      "id": "js_shanwei_daily",
+      "title": "〖本地人履痕〗携秋畅游金山寺",
+      "url": "https://swsadmin.shanwei.gov.cn/shanweinews/hlf/202311/b820281c02434013995ff34e96a41001.shtml",
+      "publisher": "汕尾日报社（汕尾市政府网站承载）"
+    },
+    {
+      "id": "js_water_land_music",
+      "title": "我省佛教界2人入选第六批国家级非物质文化遗产代表性传承人推荐人选",
+      "url": "https://jsfj.net/newsinfo/6840201.html",
+      "publisher": "江苏省佛教协会"
+    },
+    {
+      "id": "js_new_year_custom",
+      "title": "镇江：“金山抬金”祈愿丰年",
+      "url": "https://www.zgjssw.gov.cn/shixianchuanzhen/zhenjiang/202502/t20250203_8453187.shtml",
+      "publisher": "中共江苏省委新闻网（来源：新华日报）"
+    },
+    {
+      "id": "jc_hangzhou_buddhism",
+      "title": "杭州净慈寺",
+      "url": "https://hzfjxh.com/art/231209/33315960",
+      "publisher": "杭州市佛教协会"
+    },
+    {
+      "id": "jc_hangzhou_united_front",
+      "title": "佛教——净慈寺",
+      "url": "https://www.hztyzx.org.cn/article/7817.html",
+      "publisher": "中共杭州市委统一战线工作部"
+    },
+    {
+      "id": "jc_ancestral_hall",
+      "title": "杭州净慈寺复建济公殿 预计本月底开放",
+      "url": "https://hznews.hangzhou.com.cn/chengshi/content/2015-12/02/content_5999787.htm",
+      "publisher": "杭州网·杭州新闻中心"
+    },
+    {
+      "id": "jc_buddha_birthday_2026",
+      "title": "杭州各寺院隆重举行浴佛法会 纪念释迦牟尼佛圣诞",
+      "url": "https://www.hzfjxh.com/art/260524/96077039",
+      "publisher": "杭州市佛教协会"
+    },
+    {
+      "id": "tt_zhejiang_buddhism",
+      "title": "宁波天童寺",
+      "url": "https://www.zjfjxh.com/Public/NewsInfo.aspx?id=4c5c8c98-fa69-4f25-8c32-6cba38ecb614&type=3",
+      "publisher": "浙江省佛教协会"
+    },
+    {
+      "id": "tt_ningbo_places",
+      "title": "科普成果｜图说宁波最美老地名①",
+      "url": "https://www.zjskw.gov.cn/art/2021/9/14/art_1229516293_40804.html",
+      "publisher": "浙江省社会科学界联合会（课题成果：宁波工程学院）"
+    },
+    {
+      "id": "tt_ningbo_guide",
+      "title": "科普成果｜2022，千年宁波欢迎你（迎亚运宁波旅游双语读本）①",
+      "url": "https://www.zjskw.gov.cn/art/2021/9/14/art_1229536557_44444.html",
+      "publisher": "浙江省社会科学界联合会"
+    },
+    {
+      "id": "tt_ningbo_daily",
+      "title": "天童文化的传承与丝路文明",
+      "url": "https://epaper.cnnb.com.cn/nbrb/pc/content/202403/04/content_143219.html",
+      "publisher": "宁波日报"
+    },
+    {
+      "id": "src-tao-tianshifu-gov-archive",
+      "title": "道教祖庭——嗣汉天师府（鹰潭市政府原网页存档）",
+      "url": "https://web.archive.org/web/20090820223520/http://www.yingtan.gov.cn/lygg/jdtj/200810/t20081018_16342.htm",
+      "publisher": "鹰潭市人民政府（互联网档案馆存档）"
+    },
+    {
+      "id": "src-tao-tianshifu-shanghai",
+      "title": "中心调研组赴江西葛仙山、龙虎山嗣汉天师府调研考察",
+      "url": "https://mzzj.sh.gov.cn/zxdt_zxyw/20230825/fcd45627389840ea84af2e61e13ea0e7.html",
+      "publisher": "上海市民族和宗教事务局"
+    },
+    {
+      "id": "src-tao-tianshidong-mzb",
+      "title": "天师洞：青城丹台隐仙踪",
+      "url": "https://www.mzb.com.cn/mzbzj/dongtai/202510/t20251017_195740.html",
+      "publisher": "中国民族报社／中国民族宗教网"
+    },
+    {
+      "id": "src-tao-tianshidong-daoinfo",
+      "title": "青城山常道观",
+      "url": "https://zh.daoinfo.org/index.php?title=青城山常道观&variant=zh-hans",
+      "publisher": "道教文化中心资料库"
+    },
+    {
+      "id": "src-tao-baopu-hangzhou",
+      "title": "道教——葛岭抱朴道院",
+      "url": "https://www.hztyzx.org.cn/index.php/article/7802.html",
+      "publisher": "中共杭州市委统一战线工作部"
+    },
+    {
+      "id": "src-tao-changchun-wuchang",
+      "title": "长春观",
+      "url": "https://www.wuchang.gov.cn/zjwc/wcly/you/zmjd/202005/t20200507_1241517.html",
+      "publisher": "武汉市武昌区人民政府"
+    },
+    {
+      "id": "src-tao-changchun-daoinfo",
+      "title": "武汉长春观",
+      "url": "https://zh.daoinfo.org/index.php?title=武汉长春观&variant=zh-hans",
+      "publisher": "道教文化中心资料库（引中国道教协会《洞天胜境》等）"
+    },
+    {
+      "id": "src-tao-xuanmiao-association-archive",
+      "title": "苏州玄妙观——现存最大的宋代木构建筑（原网页存档）",
+      "url": "https://web.archive.org/web/20231210101510/http://www.jsdjxh.com/show.asp?id=298",
+      "publisher": "江苏省道教协会（互联网档案馆存档）"
+    },
+    {
+      "id": "src-tao-xuanmiao-architecture",
+      "title": "姑苏区完成玄妙观周边灯光亮化提升",
+      "url": "https://cgj.suzhou.gov.cn/srsz/qxdt/202310/a2ba5fdd0a304f8ab03c246fbac2e776.shtml",
+      "publisher": "苏州市城市管理局"
+    },
+    {
+      "id": "src-tao-xuanmiao-market",
+      "title": "说古道今｜玄妙观的传统集市",
+      "url": "https://dfzb.suzhou.gov.cn/dfzb/szdq/202210/a2d22422be504c2cb89423d0df676d90.shtml",
+      "publisher": "苏州市地方志编纂委员会办公室"
+    },
+    {
+      "id": "src-tao-xuanmiao-laozi",
+      "title": "苏州道教界举办首届老子文化节",
+      "url": "https://mzzjswj.suzhou.gov.cn/zjj/sxqdt/202303/9b77f06dcf994631971476447b008c2c.shtml",
+      "publisher": "苏州市民族宗教事务局"
+    },
+    {
+      "id": "src-tao-sanyuan-yuexiu",
+      "title": "三元宫",
+      "url": "https://www.yuexiu.gov.cn/zjyx/yxjd/zjwh/content/post_8665063.html",
+      "publisher": "广州市越秀区人民政府（来源：广州三元宫公众号）"
+    },
+    {
+      "id": "src-tao-sanyuan-gazetteer",
+      "title": "三元宫（《广州觅胜》节选）",
+      "url": "https://www.gzsqw.org.cn/c/sdfzpc/ycls/40129.jhtml",
+      "publisher": "中共广州市委党史文献研究室／广州市人民政府地方志办公室"
+    },
+    {
+      "id": "src-tao-sanyuan-charity",
+      "title": "广州道教三元宫开展三月三鲍姑诞公益慈善活动",
+      "url": "https://mzzjj.gz.gov.cn/xwdt/ttdt/content/post_9601051.html",
+      "publisher": "广州市民族宗教事务局（来源：广州市道教协会）"
+    },
+    {
+      "id": "src-tao-jindian-inscriptions",
+      "title": "“南滇福神”：云南真武信仰与崇祀研究（萧霁虹，《弘道》丁酉年第1期）",
+      "url": "https://www.daoist.org/BookSearch%28test%29/list012/70-230.pdf",
+      "publisher": "香港道教联合会《弘道》"
+    },
+    {
+      "id": "src-tao-jindian-culture",
+      "title": "道教对云南文化的影响",
+      "url": "https://www.daoist.org/BookSearch%28test%29/list009/0294.pdf",
+      "publisher": "香港道教联合会资料库（郭武，《道家文化研究》第九辑）"
+    },
+    {
+      "id": "src-tao-jindian-fair",
+      "title": "金殿初九庙会太热闹了！400余年非遗活态传承焕新颜",
+      "url": "https://www.ynxc.gov.cn/html/2026/whxdfocus_0226/3032491.html",
+      "publisher": "中共云南省委宣传部网站（来源：云南网）"
+    },
+    {
+      "id": "src-tao-macau-worldheritage",
+      "title": "哪咤庙（大三巴）",
+      "url": "https://www.wh.gov.mo/gb/site/detail/19",
+      "publisher": "澳门特别行政区政府文化局／澳门世界遗产"
+    },
+    {
+      "id": "src-tao-macau-temple-story",
+      "title": "体现忠义传承 大三巴哪咤庙百年传奇",
+      "url": "https://www.gcs.gov.mo/news/detail/zh-hans/M25EZ4ty9B",
+      "publisher": "澳门特别行政区政府新闻局"
+    },
+    {
+      "id": "src-tao-macau-gallery",
+      "title": "大三巴哪咤展馆",
+      "url": "https://cultural.dscd.gov.mo/gb/NaTcha",
+      "publisher": "澳门特别行政区政府文化体育局"
+    },
+    {
+      "id": "regional_dazhao_wsb",
+      "title": "大昭寺",
+      "url": "https://wsb.xizang.gov.cn/xzjx/lyjd/201107/t20110713_100945.html",
+      "publisher": "西藏自治区外事办公室"
+    },
+    {
+      "id": "regional_dazhao_lasa",
+      "title": "大昭寺",
+      "url": "https://lasa.xzdw.gov.cn/zt2_1927/07/201204/t20120406_97406.html",
+      "publisher": "中共拉萨市委办公室"
+    },
+    {
+      "id": "regional_zhebang_wsb",
+      "title": "哲蚌寺",
+      "url": "https://wsb.xizang.gov.cn/xzjx/lyjd/201107/t20110713_100953.html",
+      "publisher": "西藏自治区外事办公室"
+    },
+    {
+      "id": "regional_zhebang_zhanfo",
+      "title": "拉萨哲蚌寺举行雪顿节展佛活动",
+      "url": "https://wlt.xizang.gov.cn/xwzx_69/wlyw/dsdt/202408/t20240806_428871.html",
+      "publisher": "西藏自治区文化和旅游厅（中国新闻网）"
+    },
+    {
+      "id": "regional_taer_guinan",
+      "title": "塔尔寺",
+      "url": "https://www.guinan.gov.cn/lnb/zc1__zwgk/zc/aztfl/smhgly/content_18609295",
+      "publisher": "贵南县人民政府"
+    },
+    {
+      "id": "regional_taer_huangzhong",
+      "title": "佛教圣地—塔尔寺",
+      "url": "https://huangzhong.gov.cn/html/y/5820.html",
+      "publisher": "西宁市湟中区人民政府"
+    },
+    {
+      "id": "regional_taer_ich",
+      "title": "塔尔寺酥油花（国家级非遗项目Ⅶ-48）",
+      "url": "https://www.ihchina.cn/project_details/14054.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆"
+    },
+    {
+      "id": "regional_labuleng_xiahe",
+      "title": "拉卜楞寺",
+      "url": "https://www.xiahe.gov.cn/info/1166/41386.htm",
+      "publisher": "夏河县人民政府"
+    },
+    {
+      "id": "regional_labuleng_survey",
+      "title": "旅游资源单体普查表：拉卜楞寺（正文第144—146页）",
+      "url": "https://wlt.gansu.gov.cn/wlt/c118256/202308/169916340/files/984e9e5f38394c51803e753ad6fa617a.pdf#page=147",
+      "publisher": "甘肃省文化和旅游厅"
+    },
+    {
+      "id": "regional_labuleng_repair",
+      "title": "拉卜楞寺将修缮8座佛殿",
+      "url": "https://www.maqu.gov.cn/info/1042/4211.htm",
+      "publisher": "玛曲县人民政府"
+    },
+    {
+      "id": "regional_longxing_sjz",
+      "title": "隆兴寺",
+      "url": "https://www.sjz.gov.cn/columns/aee01a7b-4f7d-42b0-a53b-8c8029713e07/202509/25/c03eefbd-36f0-44b4-9e11-5d93244b223d.html",
+      "publisher": "石家庄市人民政府"
+    },
+    {
+      "id": "regional_hebei_relics",
+      "title": "河北省第一至六批全国重点文物保护单位简介（隆兴寺、普宁寺）",
+      "url": "https://wenwu.hebei.gov.cn/system/2023/10/16/030257948.shtml",
+      "publisher": "河北省文物局"
+    },
+    {
+      "id": "regional_longxing_xinhua",
+      "title": "保护千年古刹 传承历史文脉",
+      "url": "https://paper.people.com.cn/rmrbhwb/html/2024-07/02/content_26066703.htm",
+      "publisher": "人民日报海外版（新华社）"
+    },
+    {
+      "id": "regional_puning_chengde",
+      "title": "普宁寺景区",
+      "url": "https://wwj.chengde.gov.cn/art/2018/11/8/art_962_753948.html",
+      "publisher": "承德市文物局"
+    },
+    {
+      "id": "regional_puning_neac",
+      "title": "承德避暑山庄：各民族交往交流交融的历史见证",
+      "url": "https://www.neac.gov.cn/seac/c103391/202309/1167585.shtml",
+      "publisher": "国家民族事务委员会"
+    },
+    {
+      "id": "regional_guangxiao_heritage",
+      "title": "光孝寺",
+      "url": "https://www.prdculture.org.cn/ygawlzxw/wzwhycr/202312/70630b08d2ea4390a9fa848963847709.shtml",
+      "publisher": "粤港澳文旅资讯网（广东省文物局）"
+    },
+    {
+      "id": "regional_guangxiao_yuexiu",
+      "title": "光孝寺",
+      "url": "https://www.yuexiu.gov.cn/zjyx/yxjd/zjwh/content/post_8665058.html",
+      "publisher": "广州市越秀区人民政府"
+    },
+    {
+      "id": "regional_chengtian_religion",
+      "title": "泉州承天寺",
+      "url": "https://mzzj.quanzhou.gov.cn/zjzc/qzzjhdcs/200712/t20071207_2313560.htm",
+      "publisher": "泉州市民族与宗教事务局"
+    },
+    {
+      "id": "regional_chengtian_tourism",
+      "title": "承天寺",
+      "url": "https://www.quanzhou.gov.cn/lyb/lysy/zjsm/200808/t20080811_3512.htm",
+      "publisher": "泉州市人民政府"
+    },
+    {
+      "id": "regional_chengtian_2023",
+      "title": "年轻人流行到泉州打卡“寺庙游”：“世界宗教博物馆”火爆出圈",
+      "url": "https://www.quanzhou.gov.cn/lyb/lyxw/202304/t20230411_2867829.htm",
+      "publisher": "泉州市人民政府"
+    },
+    {
+      "id": "temple-baseline-1983",
+      "title": "国发〔1983〕60号附件：汉族地区佛道教全国重点寺观名单（历史录本）",
+      "url": "https://zh.wikisource.org/zh-hans/国务院批转国务院宗教事务局《关于确定汉族地区佛道教全国重点寺观的报告》的通知",
+      "publisher": "国务院原文件；维基文库录本"
     }
   ],
   "temples": [
+    {
+      "id": "tiantai_guoqing",
+      "name": "天台国清寺",
+      "aliases": [
+        "国清寺",
+        "天台寺",
+        "景德国清寺"
+      ],
+      "city": "浙江·台州天台",
+      "region": "浙江",
+      "type": "佛寺",
+      "summary": "天台山麓的国清寺是天台宗祖庭，隋代肇建，现存建筑沿清代格局展开。释迦铜像、楠木罗汉、隋代线刻像与隋梅，把跨越朝代的佛教艺术、祖师记忆和山林生活并置在一座寺院中。",
+      "storyTitle": "一座寺，留住天台宗的山林记忆",
+      "storyParagraphs": [
+        "国清寺始建于隋开皇十八年，初名天台寺，后来改用国清寺名。智顗的教观传统由此传承，又经最澄、义天等僧人传播海外。今日所见殿宇经历历代重修，主要格局形成于清代，并非整座隋代建筑原貌。",
+        "大雄宝殿可循实物辨认释迦牟尼铜像与两侧楠木十八罗汉；弥勒殿内另有韦驮铜像。史志还记下隋代七尊线刻像，其中有文殊、普贤、观世音与大势至。这些造像是跨朝代汇聚的艺术遗存，不能只凭殿名概括。",
+        "隋梅相传由天台宗五祖灌顶亲植，寺前的丰干桥、寒拾亭则纪念丰干、寒山和拾得。关于古树与高僧的故事，为寺院添上诗意；亲植说应当作为传承记忆理解，而可核对的碑亭、桥与造像，是今天的游览线索。"
+      ],
+      "deities": [
+        "shijia",
+        "luohan",
+        "wei_tuo",
+        "guanyin",
+        "wenshu",
+        "puxian",
+        "dashizhi"
+      ],
+      "associationNote": "释迦牟尼、十八罗汉与韦驮有具体造像记录；文殊、普贤、观音据隋代线刻像关联。文物、殿内供像与祖师纪念属于不同层次，此表不是全寺现时供奉清单。",
+      "unprofiledDeities": [
+        "药王菩萨",
+        "导师菩萨",
+        "智顗",
+        "灌顶",
+        "寒山",
+        "拾得",
+        "丰干"
+      ],
+      "tips": [
+        "先沿中轴辨认殿堂，再留意铜像与木雕材质的区别。",
+        "隋梅、碑亭及寺外隋塔宜连同重修历史一起看。",
+        "佛事与僧众生活区域保持安静，具体开放安排以寺院公告为准。"
+      ],
+      "nuance": "释迦铜像的断代在不同介绍中存在差异，本文不下年代定论；隋梅亲植说属于寺院传统叙事。",
+      "sources": [
+        "gq_taizhou_heritage",
+        "gq_taizhou_temples",
+        "gq_taizhou_scenic"
+      ],
+      "image": "temple-guoqing-dec1"
+    },
+    {
+      "id": "dangyang_yuquan",
+      "name": "当阳玉泉寺",
+      "aliases": [
+        "玉泉寺",
+        "玉泉护国寺"
+      ],
+      "city": "湖北·宜昌当阳",
+      "region": "湖北",
+      "type": "佛寺",
+      "summary": "玉泉寺坐落玉泉山东麓，是天台宗祖庭之一。北宋铁塔、古铁镬与观音画像构成清晰的文物线索，山麓显烈祠连接关公信仰。佛教法脉、三国叙事与山泉景观在此相遇，需分层阅读。",
+      "storyTitle": "铁塔下，读佛教与关公相遇的故事",
+      "storyParagraphs": [
+        "玉泉寺的宗教历史与智顗来此弘法紧密相连，成为天台宗的重要祖庭。湖北佛协将其列入荆楚著名丛林。寺院的传承不只是一段开山故事，历代殿宇、铁塔与古器物，也保留着不同年代经营修护的痕迹。",
+        "棱金铁塔又称如来舍利塔，铸于北宋嘉祐六年，八角十三级，是观察古代铸铁建筑的重要实物。寺内另有古铁镬与观音画像石刻。观音像归于吴道子的说法流传已久，欣赏线条之余，应把作者传说与文物本体分开。",
+        "山麓显烈祠与汉云长显圣处石望表，见证关公信仰在此积累。地方介绍援引《三国演义》讲述关羽亡后求头、经普净点化的故事；这是文学与民间信仰叙事，碑祠实物可以寻访，显圣情节则不能作为史实复述。"
+      ],
+      "deities": [
+        "guanyin",
+        "guandi"
+      ],
+      "associationNote": "观音关联来自画像石刻；关帝关联来自山麓显烈祠、显圣处碑表和护法信仰传统，涵盖玉泉山寺院文化范围，不能据此断言关帝是玉泉寺唯一主尊。",
+      "unprofiledDeities": [
+        "智顗",
+        "普净"
+      ],
+      "tips": [
+        "铁塔适合从外部观察塔身层级与铸造细节，不触摸或攀爬。",
+        "看观音画像时，区分画面实物与吴道子作者传说。",
+        "显烈祠和显圣处可作为关公文化线索，与佛殿参访分别理解。"
+      ],
+      "nuance": "关公显圣属于传说；观音画像的吴道子归属采用“相传”措辞。寺内现存主尊组合未据可靠文字核全。",
+      "sources": [
+        "yq_dangyang",
+        "yq_hubei_buddhism"
+      ],
+      "image": "temple-dangyang-yuquan-dec1"
+    },
+    {
+      "id": "songshan_shaolin",
+      "name": "嵩山少林寺",
+      "aliases": [
+        "少林寺",
+        "嵩山少林禅寺"
+      ],
+      "city": "河南·郑州登封",
+      "region": "河南",
+      "type": "佛寺",
+      "summary": "少林寺位于嵩山少室山一带，兼具禅宗祖庭、武术传统与文物遗产的多重身份。常住院殿堂、千佛殿罗汉壁画和历代僧人墓塔，提醒来访者：这里既有流传的故事，有可细读的实物。",
+      "storyTitle": "功夫声名之外，沿殿堂与墓塔读少林",
+      "storyParagraphs": [
+        "少林寺历经北朝以来的兴废，常住院是僧人举行佛事的主体空间。沿中轴可见山门、天王殿、大雄宝殿与千佛殿等建筑，部分殿宇在近现代重建。观察寺院时，把建筑年代与寺史年代分开，更能看清它的延续。",
+        "公开介绍明确记载大雄宝殿的释迦牟尼、药师佛和阿弥陀佛造像，以及各自的胁侍菩萨；山门有弥勒、韦驮，天王殿有四大天王。千佛殿的大型五百罗汉壁画，又提供了区别于立体供像的佛教图像阅读方式。",
+        "立雪亭相传与慧可求法故事有关，白衣殿壁画也绘有十三和尚救唐王等传统题材。故事与图像可以帮助理解少林文化，却不宜把神异细节逐一坐实。寺西塔林是历代僧人的墓地，塔铭、形制和年代提供另一种历史证据。"
+      ],
+      "deities": [
+        "shijia",
+        "yaoshi",
+        "amituo",
+        "guanyin",
+        "wenshu",
+        "puxian",
+        "mile",
+        "wei_tuo",
+        "sitianwang",
+        "luohan",
+        "dizang",
+        "dashizhi"
+      ],
+      "associationNote": "前三佛与菩萨据大雄宝殿造像介绍，弥勒、韦驮和四天王据山门及天王殿，罗汉据壁画，地藏据地藏殿。资料反映公开介绍中的已证对象，不代表当前逐殿完整盘点。",
+      "unprofiledDeities": [
+        "毗卢遮那佛",
+        "日光菩萨",
+        "月光菩萨",
+        "紧那罗王",
+        "达摩",
+        "慧可"
+      ],
+      "tips": [
+        "常住院可按殿堂顺序观看，留意哪些建筑属于重建。",
+        "塔林是僧人墓地，保持肃静并遵守保护围栏。",
+        "看壁画、碑铭时不触摸，拍摄与进入范围以现场提示为准。"
+      ],
+      "nuance": "达摩面壁、慧可立雪等故事含宗门传说层次；本条不采用某一个有争议的建寺年份作为唯一结论。",
+      "sources": [
+        "sl_zhengzhou_heritage",
+        "sl_henan_weather",
+        "sl_pagoda_forest"
+      ],
+      "image": "temple-shaolin-dec1"
+    },
+    {
+      "id": "xian_dacien",
+      "name": "西安大慈恩寺",
+      "aliases": [
+        "大慈恩寺",
+        "慈恩寺"
+      ],
+      "city": "陕西·西安",
+      "region": "陕西",
+      "type": "佛寺",
+      "summary": "大慈恩寺因唐代皇家建寺、玄奘译经与大雁塔而著名，是唯识宗祖庭。现存寺院历经后世改建，玄奘三藏院承载祖师纪念。读碑、看塔、参访佛殿时，可辨认其历史遗存与宗教生活。",
+      "storyTitle": "大雁塔下，寻找真实的玄奘",
+      "storyParagraphs": [
+        "唐贞观二十二年，太子李治为追念母亲文德皇后而营建大慈恩寺。玄奘在此主持译经，寺院成为唯识宗祖庭。今天所见寺院经历明清及近现代改建，范围也与唐代不同，古塔并不能代表整座寺院保持唐代原状。",
+        "大雁塔始建于唐永徽三年，与玄奘带回的经典和译经事业相连。塔下的圣教序碑刻、线刻佛像与明代铁钟，为阅读寺院提供实物线索。它们分别属于碑刻、建筑和法器，不能据塔内展陈反推全部佛殿的供奉组合。",
+        "玄奘三藏院在二〇〇〇年落成，祖师纪念并未只停留在古迹说明上。寺方近年的纪念法会在大遍觉堂举行，并有瞻礼玄奘舍利的仪程。寺院也举行观音圣诞与浴佛法会，显示祖师追思和佛菩萨信仰各有位置。"
+      ],
+      "deities": [
+        "guanyin",
+        "shijia"
+      ],
+      "associationNote": "观音据寺院观音圣诞法会记录，释迦牟尼据佛诞浴佛法会记录，均属仪式关联；玄奘另为祖师纪念与舍利瞻礼对象。本条未将仪式关联写成当前佛殿主尊名录。",
+      "unprofiledDeities": [
+        "玄奘"
+      ],
+      "tips": [
+        "将大雁塔、碑刻与玄奘三藏院作为三组线索分开观看。",
+        "理解玄奘时，以译经与求法史为主，小说《西游记》属于文学再创作。",
+        "登塔、法会与殿堂开放可能有不同安排，以寺院现场说明为准。"
+      ],
+      "nuance": "大雁塔是寺内建筑，不等于整个寺院；本条没有以大雄宝殿的通用含义推定实际供像。",
+      "sources": [
+        "ce_xian_history",
+        "ce_shaanxi_buddhism",
+        "ce_xuanzang_memorial",
+        "ce_guanyin_ritual",
+        "ce_buddha_birthday"
+      ],
+      "image": "temple-daciensi-dec1"
+    },
+    {
+      "id": "xian_daxingshan",
+      "name": "西安大兴善寺",
+      "aliases": [
+        "大兴善寺"
+      ],
+      "city": "陕西·西安",
+      "region": "陕西",
+      "type": "佛寺",
+      "summary": "大兴善寺是长安佛经翻译与汉传密教历史的地点。开元三大士的译传事业、重建大殿中的五方五佛和延续至今的法会，构成寺院特色。它的祖庭身份，应与营建的殿堂实物分别理解。",
+      "storyTitle": "长安译场里，辨认唐密留下的线索",
+      "storyParagraphs": [
+        "隋唐时期，大兴善寺是长安重要的译经场。善无畏、金刚智、不空等高僧在此译经传法，使寺院成为汉传佛教密宗祖庭。关于开创年代，公开介绍有西晋建寺的说法；游览的重点仍可落在有据可循的隋唐译传史上。",
+        "陕西佛协的寺院介绍明确指出，二〇一一年落成的大雄宝殿内供五方五佛圣像。这是理解密教图像的重要线索，不能换成别寺常见的三佛组合。院内观音殿、法堂等建筑，又呈现寺院在历次修复中逐渐形成的层次。",
+        "二〇一〇年的参访记录写到圆仁法相、文殊殿及地藏圣诞法会，二〇二四年又有浴佛法会记录。跨国交流与具体仪式，使祖庭不只是古代标签。祖师像、菩萨殿与年度法会各有性质，阅读时应保留这些差别。"
+      ],
+      "deities": [
+        "guanyin",
+        "wenshu",
+        "dizang",
+        "shijia"
+      ],
+      "associationNote": "观音、文殊据具体殿堂与参访记录，地藏、释迦牟尼据相关法会。主殿供五方五佛，具体尊像还可按现场题记辨认；法会关联与殿堂主供需分开理解。",
+      "unprofiledDeities": [
+        "善无畏",
+        "金刚智",
+        "不空",
+        "圆仁",
+        "五方五佛（整体造像）"
+      ],
+      "tips": [
+        "主殿先看五佛整体布局，再按现场题记辨认个别尊像。",
+        "圆仁等祖师纪念与佛菩萨供奉可分开阅读。",
+        "殿堂内轻声参访，法会期间依寺院引导通行。"
+      ],
+      "nuance": "五方五佛的具体尊名组合未从本次采用的寺院文字逐尊核实，因此保留整体称谓。",
+      "sources": [
+        "dx_shaanxi_buddhism",
+        "dx_ordaining_site",
+        "dx_japan_visit",
+        "dx_buddha_birthday_2024"
+      ]
+    },
+    {
+      "id": "suzhou_hanshan",
+      "name": "苏州寒山寺",
+      "aliases": [
+        "寒山寺",
+        "古寒山寺"
+      ],
+      "city": "江苏·苏州",
+      "region": "江苏",
+      "type": "佛寺",
+      "summary": "寒山寺因《枫桥夜泊》闻名，诗碑、钟声与寒山拾得形象塑造了它的记忆。殿内释迦牟尼、明代铁罗汉和千手观音石刻各有实物线索，晚清重修的历史，让古寺的延续更加具体可读。",
+      "storyTitle": "夜半钟声之外，读寒山与拾得",
+      "storyParagraphs": [
+        "今日寒山寺的面貌，包含晚清以来多次修葺的成果。宣统年间，江苏巡抚程德全等人捐俸集资，重建殿宇长廊，并组织刻制寒山诗、重修碑记与人物画像。寺中的古意，既来自诗名，也来自这些有年代的保存行动。",
+        "大雄宝殿内可辨认释迦牟尼佛像和两侧明代铁铸罗汉，佛后另有罗聘所绘寒山、拾得的石刻画像。寒拾殿还保存千手观音画像石刻与张即之书经石刻。供像、祖师画像和书法在此并置，值得分别停步细看。",
+        "寒山、拾得在传承中逐渐成为和合二圣，相关故事强调忍让、化解冲突与相处之道。江苏佛协同时指出，两人的历史行踪带有难以考定之处。以和合故事理解寺院文化，并不需要把所有民间情节认定为真实生平。"
+      ],
+      "deities": [
+        "shijia",
+        "luohan",
+        "guanyin"
+      ],
+      "associationNote": "释迦牟尼据大殿供像，罗汉据明代铁铸像，观音据寒拾殿千手观音画像石刻。寒山、拾得兼有祖师纪念与和合信仰的意义。",
+      "unprofiledDeities": [
+        "寒山",
+        "拾得",
+        "丰干"
+      ],
+      "tips": [
+        "看《枫桥夜泊》诗碑时，也可留意题刻者与重修背景。",
+        "十八罗汉、寒拾画像和千手观音石刻可分别观察其材质与位置。",
+        "钟声活动安排随时段与节庆变化，以寺院当期公告为准。"
+      ],
+      "nuance": "张继诗中的钟不应自动等同今天的某一口钟；寒山拾得的和合故事属于长期形成的宗教文化传统。",
+      "sources": [
+        "hs_chinese_times",
+        "hs_suzhou_history",
+        "hs_hehe"
+      ]
+    },
+    {
+      "id": "nanjing_qixia",
+      "name": "南京栖霞寺",
+      "aliases": [
+        "栖霞寺",
+        "栖霞古寺",
+        "栖霞精舍",
+        "功德寺"
+      ],
+      "city": "江苏·南京",
+      "region": "江苏",
+      "type": "佛寺",
+      "summary": "栖霞寺依栖霞山而建，源出南齐明僧绍舍宅，是三论宗祖庭。弥勒殿、毗卢殿、舍利塔与千佛岩，把历代的佛教建筑和造像联在山间。寺院重建史与六朝遗存，应在游览中分别辨认。",
+      "storyTitle": "六朝山寺，沿石刻与殿宇层层读来",
+      "storyParagraphs": [
+        "南齐永明二年，明僧绍舍宅，法度以栖霞精舍为基础创建寺院；南梁僧朗在此弘扬三论教义，栖霞因而被尊为三论宗祖庭。后世多次兴废，清末民初又由宗仰等人推动恢复，今天的殿宇并非全是六朝原构。",
+        "南京地方志的寺院介绍明确记载，弥勒殿有弥勒像，毗卢殿供毗卢佛，梵天、帝释及诸天分立；佛后另有观音像。文献同时说明部分塑像在一九七九年重塑，观看造像风格时，应将信仰身份与制作年代区分开。",
+        "殿宇之外，舍利塔与千佛岩构成阅读栖霞艺术的重要线索。地方志注明舍利塔曾在南唐重建，千佛岩则与齐梁造像活动有关；鉴真纪念堂又增加后世纪念层次。山色会随季节变化，文物的年代却需要逐一辨认。"
+      ],
+      "deities": [
+        "mile",
+        "guanyin"
+      ],
+      "associationNote": "弥勒殿的弥勒、毗卢殿佛后的观音均有塑像记载；主殿毗卢佛与梵天、帝释等尊像另列。此处记录具体造像，不据殿名推定未记载的护法身份。",
+      "unprofiledDeities": [
+        "毗卢遮那佛",
+        "梵天",
+        "帝释天",
+        "鉴真",
+        "明僧绍",
+        "法度",
+        "僧朗"
+      ],
+      "tips": [
+        "沿山势游寺，舍利塔与千佛岩宜单独留出观赏时间。",
+        "阅读殿堂题名时，注意毗卢佛与其他佛尊名号的区别。",
+        "石刻、古塔不触摸，进出殿堂及山间台阶留意现场引导。"
+      ],
+      "nuance": "六朝建寺史、齐梁石刻、南唐塔与近现代重塑造像各属不同年代，不宜统一称为六朝原物。",
+      "sources": [
+        "qx_nanjing_religion",
+        "qx_nanjing_history"
+      ]
+    },
+    {
+      "id": "zhenjiang_jinshan",
+      "name": "镇江金山寺",
+      "aliases": [
+        "金山寺",
+        "江天禅寺",
+        "金山江天禅寺",
+        "泽心寺",
+        "龙游寺"
+      ],
+      "city": "江苏·镇江",
+      "region": "江苏",
+      "type": "佛寺",
+      "summary": "金山寺又称江天禅寺，以殿阁依山、寺裹山的布局著称。弥勒、三佛与罗汉供像，慈寿塔、法海洞和水陆仪式传统各有线索。白蛇传说使古寺家喻户晓，寺史却比斗法故事更为丰富。",
+      "storyTitle": "寺裹山，故事与真实寺史交叠",
+      "storyParagraphs": [
+        "金山寺始建于东晋，历有泽心寺、龙游寺等名称，清代又获江天禅寺名。金山原是江中山体，后来因水道变迁与陆地相连。沿山盘旋的殿阁、回廊与高处慈寿塔，仍能帮助人想象古人从江上望寺的视角。",
+        "关于现存供像，文物建筑专题明确记载，天王殿供大肚弥勒，大雄宝殿有释迦牟尼、药师佛、阿弥陀佛及十八罗汉；地方公开游记另记佛后观音像。三佛、罗汉与菩萨在具体殿中各有位置，不只是殿名的通用解释。",
+        "白娘子水漫金山属于《白蛇传》的文学与民间叙事，法海洞的故事也应放在这种文化背景下阅读。寺院另一条重要传统是水陆法会仪式音乐，已进入国家级非遗名录；诵唱、法会与传说，是理解金山的不同入口。"
+      ],
+      "deities": [
+        "mile",
+        "shijia",
+        "yaoshi",
+        "amituo",
+        "luohan",
+        "guanyin"
+      ],
+      "associationNote": "弥勒、释迦牟尼、药师、阿弥陀佛及罗汉据具体供像介绍，观音据公开实地游记补充。财神殿虽有报道，但未核明财神尊名，不据民俗名称映射为关帝或其他特定神祇。",
+      "unprofiledDeities": [
+        "法海",
+        "财神（尊名未详）"
+      ],
+      "tips": [
+        "按体力选择登山段，殿阁和回廊之间有连续台阶。",
+        "慈寿塔是否可进入，以现场保护和开放提示为准。",
+        "白蛇题材适合当作民间文学观看，礼佛仍尊重寺院当日秩序。"
+      ],
+      "nuance": "全国有多处同名金山寺，本条专指江苏镇江江天禅寺；水漫金山不是实际历史事件。",
+      "sources": [
+        "js_chinese_temples",
+        "js_shanwei_daily",
+        "js_water_land_music",
+        "js_new_year_custom"
+      ]
+    },
+    {
+      "id": "hangzhou_jingci",
+      "name": "杭州净慈寺",
+      "aliases": [
+        "净慈寺",
+        "净慈禅寺",
+        "慧日永明院",
+        "净慈报恩光孝禅寺"
+      ],
+      "city": "浙江·杭州",
+      "region": "浙江",
+      "type": "佛寺",
+      "summary": "南屏山下的净慈寺初名慧日永明院，连接道潜、永明延寿、如净与济公等祖师记忆。南屏晚钟、运木古井、毗卢佛像及新建释迦殿，让古寺可从西湖风景进入，可沿历史和信仰细读。",
+      "storyTitle": "南屏晚钟里，听见多代祖师的回声",
+      "storyParagraphs": [
+        "五代显德元年，吴越王钱弘俶在南屏山下建寺，迎请道潜禅师，初名慧日永明院。永明延寿后来驻锡，留下《宗镜录》等著作的影响；如净也曾住持。寺院不只属于一位名僧，而是多代传承共同积累的空间。",
+        "官方介绍记载，大雄宝殿内有毗卢遮那佛像，观音殿等殿堂与永明塔院、如净塔并存。近年开放的释迦殿下设美术馆，参访可以同时留意当代展陈。佛尊造像、祖师舍利与艺术展示各有属性，不能只用一组主神概括。",
+        "运木古井最富传奇色彩：民间说济公使建寺木材由井中涌出，这属于神异故事。可核对的是济公与寺院的历史联系，以及二〇一五年在原址复建的济公殿。听南屏晚钟时，把传说、重建和当代寺院生活并看，更有层次。"
+      ],
+      "deities": [
+        "shijia",
+        "guanyin"
+      ],
+      "associationNote": "释迦牟尼关联释迦殿及浴佛法会，观音关联观音殿；大雄宝殿主像为毗卢遮那佛。殿堂、仪式与祖师纪念各有具体语境。",
+      "unprofiledDeities": [
+        "毗卢遮那佛",
+        "道济",
+        "永明延寿",
+        "如净",
+        "道潜"
+      ],
+      "tips": [
+        "可把钟楼、运木古井与祖师塔院作为不同主题的参访点。",
+        "济公殿的复建样式与古井传说，可分别欣赏和理解。",
+        "节庆听钟往往另有预约安排，行前查看寺院或杭州市佛协公告。"
+      ],
+      "nuance": "早期公开介绍对开山人物、吴越王名存在讹误，本条依杭州市佛协较新专页，采用钱弘俶建寺、道潜开山、延寿驻锡的层次。",
+      "sources": [
+        "jc_hangzhou_buddhism",
+        "jc_hangzhou_united_front",
+        "jc_ancestral_hall",
+        "jc_buddha_birthday_2026"
+      ]
+    },
+    {
+      "id": "ningbo_tiantong",
+      "name": "宁波天童寺",
+      "aliases": [
+        "天童寺",
+        "天童禅寺",
+        "天童玲珑寺",
+        "天童景德禅寺"
+      ],
+      "city": "浙江·宁波",
+      "region": "浙江",
+      "type": "佛寺",
+      "summary": "天童寺位于宁波太白山麓，以东南佛国和禅林传统闻名，并被日本曹洞宗尊为祖庭。大殿佛像、天王殿弥勒、千僧锅与中日交流碑刻，构成实物线索；童子送水的寺名故事另属传说。",
+      "storyTitle": "太白山下，从童子传说走进千年禅林",
+      "storyParagraphs": [
+        "天童寺通常以西晋永康元年为建寺纪年，历经迁址、赐名和重建，成为浙东著名禅林。宋代列入禅院五山之中，寺中高僧与日本来华僧人往来频繁，道元求法的历史，使天童在日本曹洞宗传承中占有重要位置。",
+        "公开资料可确认大殿释迦牟尼像、天王殿弥勒像，以及寺中保存的鎏金药师铜像；后者属于文物收藏线索。宁波日报还记载供应堂中央供弥勒的特殊安排。不同地点的同名造像，联系着礼拜、日常生活与文物保存。",
+        "关于寺名，相传义兴结茅修行时，太白金星化为童子送水送柴，功成后辞去，山与寺因此得名。这是地方信仰传说。寺内千僧锅及碑刻则可作为实物观看，帮助来访者从神奇故事转向历代僧团生活和工艺细节。"
+      ],
+      "deities": [
+        "shijia",
+        "mile",
+        "yaoshi"
+      ],
+      "associationNote": "释迦牟尼据大殿造像介绍，弥勒据天王殿及供应堂记录，药师据保存的鎏金铜像，分别属于殿堂供像、僧团生活和文物收藏关联，不构成完整供奉清单。",
+      "unprofiledDeities": [
+        "义兴",
+        "宏智正觉",
+        "如净",
+        "道元",
+        "密云圆悟",
+        "太白金星（寺名传说人物）"
+      ],
+      "tips": [
+        "古松道、山门与大殿可连成一条步行线，按体力安排。",
+        "千僧锅与碑刻适合看铭文和器物细节，勿触摸攀爬。",
+        "供应堂是僧团生活空间，能否进入或用斋以寺院现场安排为准。"
+      ],
+      "nuance": "太白金星只作为寺名传说中的角色列出，不表示已确认寺中设像；药师铜像属于保存文物，未确认其现时陈列位置。",
+      "sources": [
+        "tt_zhejiang_buddhism",
+        "tt_ningbo_places",
+        "tt_ningbo_guide",
+        "tt_ningbo_daily"
+      ]
+    },
+    {
+      "id": "longhushan-tianshifu",
+      "name": "龙虎山嗣汉天师府",
+      "aliases": [
+        "嗣汉天师府",
+        "龙虎山天师府"
+      ],
+      "city": "江西·鹰潭",
+      "region": "江西",
+      "type": "道观",
+      "summary": "上清镇中的天师府兼有奉神殿堂、天师私第与园林，是理解正一天师传统的入口。玉皇殿、天师殿和万法宗坛各有奉祀对象，红墙古樟之间，也保存家族生活与宗教制度交织的痕迹。",
+      "storyTitle": "前堂奉神，后院居家",
+      "storyParagraphs": [
+        "鹰潭市政府旧资料记载，天师府于北宋崇宁四年在上清镇关门口兴建，元代迁建，明洪武初又在今址重建。它既是历代张天师的居所，也是奉神和办理道务的空间；宋代建府的时间，不等于今天每座殿宇的建造年代。",
+        "府门、大堂、私第、书屋和花园连成一体，使这里呈现少见的神道合居格局。天师殿奉张道陵，玉皇殿奉玉皇，万法宗坛的三清殿奉元始、灵宝与道德天尊。沿院落前行，可以同时阅读宫观礼仪与传统宅第的空间秩序。",
+        "院中灵泉井另有一段民间叙事：相传白玉蟾凿井取水，深及龙宫，向龙王借四海之源供炼丹演法。这个故事解释了丹井的神圣意味，却不能当作凿井工程记录。井、古树与花园共同组成天师府延续至今的地方记忆。"
+      ],
+      "deities": [
+        "zhangtianshi",
+        "yuhuang",
+        "yuanshi",
+        "lingbao",
+        "laojun",
+        "zhaogongming"
+      ],
+      "unprofiledDeities": [
+        "王长",
+        "赵升"
+      ],
+      "associationNote": "政府存档正文明确记载天师殿供奉张道陵、玉皇殿供奉玉皇大帝，万法宗坛三清殿供奉元始天尊、灵宝天尊与道德天尊；这些是殿堂奉祀关联。天师是传承称号，不能把历代张天师都等同于张道陵。 王长、赵升与赵公明为天师殿陪祀关联。",
+      "tips": [
+        "目的地在龙虎山上清镇，检索时使用完整名称，避免与其他张天师庙混淆。",
+        "参观时可依次辨认玉皇殿、天师殿与万法宗坛，注意各殿奉祀对象的区别。",
+        "殿堂、古树与水井均宜保持距离观赏；当日开放、票务与仪式安排以场所公告为准。"
+      ],
+      "nuance": "历史沿革采用政府存档，奉祀有明文依据；灵泉井通龙宫属于传说。旧资料中的住持、修建进度与游客服务不当作2026年的现状。",
+      "sources": [
+        "src-tao-tianshifu-gov-archive",
+        "src-tao-tianshifu-shanghai"
+      ]
+    },
+    {
+      "id": "qingcheng-tianshidong",
+      "name": "青城山天师洞（常道观）",
+      "aliases": [
+        "天师洞",
+        "常道观",
+        "古常道观",
+        "延庆观",
+        "昭庆观"
+      ],
+      "city": "四川·成都·都江堰",
+      "region": "四川",
+      "type": "道观",
+      "summary": "青城山前山的天师洞又称常道观，殿宇与山林相依，兼具张天师祖庭记忆和全真龙门传承。三清殿、天师造像、唐碑与古银杏，让珍贵文物、奉祀和传说在同一条幽深的山路上相遇。",
+      "storyTitle": "一座洞窟，两重道脉",
+      "storyParagraphs": [
+        "常道观始建于隋大业年间，曾用延庆观、昭庆观等名，后因洞窟与张道陵的传统联系而通称天师洞。清代陈清觉重兴宫观，近代彭椿仙继续修建；因此，古老的祖庭记忆与今日所见殿宇，需要放在不同时间层次中理解。",
+        "三清殿供奉三清道祖，天师殿后洞窟奉张道陵像，三皇殿则保存伏羲、神农、黄帝的石刻像与唐代敕书碑。宫观虽承载天师道的起源叙事，清以后又是龙门派丹台碧洞宗的重要传承地，两种历史线索在这里交会。",
+        "殿前古银杏相传为张天师亲手栽植，三岛石又被解释为天师降魔试剑的遗迹。这些传说把树木和山石编入祖师故事，使寻常山景获得宗教意义。观赏时可以体会其叙事魅力，但古树的实际树龄与手植者仍应分别看待。"
+      ],
+      "deities": [
+        "zhangtianshi",
+        "yuanshi",
+        "lingbao",
+        "laojun",
+        "fuxi",
+        "shennong",
+        "huangdi"
+      ],
+      "unprofiledDeities": [],
+      "associationNote": "三清殿奉元始、灵宝、道德天尊，天师洞窟奉张道陵；三皇殿保存伏羲、神农、黄帝石刻像。殿堂奉祀、祖师传统与文物图像各有位置。",
+      "tips": [
+        "位于青城山前山步行游线，安排山路与台阶所需的体力和时间。",
+        "可把唐碑、三皇石像、三清殿和天师洞窟分别观看，避免只把整座宫观理解为一个山洞。",
+        "山地路面逢雨可能湿滑；古树、碑刻和石像请勿攀扶触摸，路线与开放状态以景区公告为准。"
+      ],
+      "nuance": "张天师手植银杏、劈石降魔属于传统传说。建观年代、现存殿宇年代、正一天师记忆与全真龙门传承需要分别理解。",
+      "sources": [
+        "src-tao-tianshidong-mzb",
+        "src-tao-tianshidong-daoinfo"
+      ]
+    },
+    {
+      "id": "hangzhou-baopu",
+      "name": "杭州抱朴道院",
+      "aliases": [
+        "葛岭抱朴道院",
+        "抱朴庐",
+        "葛仙庵"
+      ],
+      "city": "浙江·杭州",
+      "region": "浙江",
+      "type": "道观",
+      "summary": "西湖葛岭上的抱朴道院以葛洪奉祀为核心，旧称抱朴庐、葛仙庵。葛仙殿、红梅阁与炼丹遗迹交织成山林深处的文化层次，既能追寻道教人物的地方记忆，也能读到西湖园居的变迁。",
+      "storyTitle": "葛岭留下的抱朴之名",
+      "storyParagraphs": [
+        "杭州市委统战部资料将道院前身上溯至晋代，唐代逐步扩建，后历经毁损、占用与重建。明代称葛仙庵，清代修葺后取葛洪的道号改称抱朴道院。名字的变迁，保存了这处西湖山地宫观长期纪念葛洪的传统。",
+        "道院正殿为葛仙殿，奉祀的葛洪兼有道教理论、炼丹与医药研究的历史身份。周围的古井、炼丹台与初阳台，把他的修炼生活留在葛岭的地景叙事中；这些名称与遗迹可以作为地方记忆来读，不宜据此复原全部生平。",
+        "同一片院落还留有另一层西湖往事：南宋时，这里曾被贾似道占作别墅，半闲草堂与红梅阁随后成为道院景观。现代资料又记载，道院于二〇〇四年定为坤道院。游人所见的清幽空间，连接着园居、祖师奉祀与修持生活。"
+      ],
+      "deities": [],
+      "unprofiledDeities": [
+        "葛洪"
+      ],
+      "associationNote": "道院正殿为葛仙殿，奉祀葛洪，连接祖师纪念与道教理论、炼丹和医药的历史。",
+      "tips": [
+        "以葛岭上的抱朴道院为目的地，登临有山路和台阶，宜穿便于步行的鞋。",
+        "可结合葛仙殿、红梅阁与半闲草堂辨认祖师奉祀和西湖园居两条线索。",
+        "尊重修持空间与殿堂摄影规定；开放时段、登山通行与宗教活动以当日公告为准。"
+      ],
+      "nuance": "炼丹古迹和祖师行迹包含长期形成的地方传统；不把炼丹传说写成现代医学结论，也不据此承诺祈愿或治疗效果。坤道院身份采用官方公布的历史记载。",
+      "sources": [
+        "src-tao-baopu-hangzhou"
+      ]
+    },
+    {
+      "id": "wuhan-changchun",
+      "name": "武汉长春观",
+      "aliases": [
+        "武昌长春观",
+        "长春观"
+      ],
+      "city": "湖北·武汉",
+      "region": "湖北",
+      "type": "道观",
+      "summary": "武昌大东门旁的长春观以长春子丘处机的纪念传统著称，是依山展开的全真道宫观。灵官殿、太清殿、七真殿与道藏阁层层相接，保留了江城道教、近代重建和多种建筑风格的痕迹。",
+      "storyTitle": "闹市山坡上的长春之名",
+      "storyParagraphs": [
+        "长春观之名与全真祖师丘处机的道号长春子相连。地方材料还保存老子游历松岛、丘祖来此传道等说法，但这些属于宫观传统叙事，不能逐项当作确证行程。可靠的参观线索，是这座古观承载的全真信仰与祖师纪念。",
+        "清末兵火曾重创宫观，同治三年，何合春从武当山来此主持重建，逐渐形成依山抬升的院落格局。灵官殿、太清殿、七真殿和三皇殿构成中路，西侧另有吕祖殿与道藏阁；多次修缮让古观在城市变迁中延续下来。",
+        "七真殿奉全真七子，太清殿奉老君，山门则由王灵官镇守；不同殿堂承担不同礼仪意义。道藏阁又结合传统宫观屋顶与西式建筑元素，提示这里的历史并非凝固于一个朝代，近代武汉的审美与交流也进入了道观。"
+      ],
+      "deities": [
+        "laojun",
+        "wanglingguan",
+        "lvdongbin",
+        "fuxi",
+        "shennong",
+        "huangdi"
+      ],
+      "unprofiledDeities": [
+        "丘处机",
+        "全真七子"
+      ],
+      "associationNote": "武昌区政府正文列有太清殿、灵官殿与吕祖殿；道教文化中心引中国道教协会《洞天胜境》等文献的正文进一步明确老君、王灵官与吕洞宾奉祀。丘处机及全真七子作为未建档祖师保留。",
+      "tips": [
+        "检索时加上武汉或武昌，避免误到其他城市的同名长春观。",
+        "宫观院落依山递升，宜按殿堂顺序慢行，并留意台阶。",
+        "可特别观察道藏阁的建筑混合风格；仪式期间保持安静，参观与摄影遵守现场规定。"
+      ],
+      "nuance": "丘处机亲至武汉和老子游松岛的说法有传说性质，未作为确证史实；也没有把旧政府页面中的拟建西王母殿当作已建成奉祀证据。",
+      "sources": [
+        "src-tao-changchun-wuchang",
+        "src-tao-changchun-daoinfo"
+      ]
+    },
+    {
+      "id": "suzhou-xuanmiao",
+      "name": "苏州玄妙观",
+      "aliases": [
+        "玄妙观",
+        "圆妙观",
+        "真庆道院"
+      ],
+      "city": "江苏·苏州",
+      "region": "江苏",
+      "type": "道观",
+      "summary": "观前街因玄妙观得名，该古观以南宋三清殿为核心，奉祀三清道祖。宋代木构、老子像碑与延续的道乐仪式之外，观内外也曾聚集年画、曲艺和小吃，宗教空间与苏州市井在此相接。",
+      "storyTitle": "一座古观，半部观前街记忆",
+      "storyParagraphs": [
+        "江苏省道教协会记述，玄妙观创建于西晋咸宁二年，初名真庆道院，元代改今名，清初又因避讳称圆妙观。今天的核心三清殿重建于南宋淳熙六年，因而宫观的建置历史，比眼前这座宋代殿堂还要更早许多。",
+        "三清殿内奉元始天尊、灵宝天尊与道德天尊，后者又称太上老君。重檐屋顶、成组斗拱与宽阔殿身展现宋代宫式建筑面貌。近年的老子文化节仍在此举行科仪、讲经与文化市集，古建筑也继续容纳活态宗教生活。",
+        "地方志中的玄妙观还有热闹的一面：旧时年画摊、茶馆、小吃和杂耍汇集，三清殿内甚至曾有年画市场。苏州人所谓白相玄妙观，包含日常游逛的意味。庄严的奉祀与亲近的市井并存，共同塑造了观前街的城市记忆。"
+      ],
+      "deities": [
+        "yuanshi",
+        "lingbao",
+        "laojun"
+      ],
+      "unprofiledDeities": [],
+      "associationNote": "江苏省道教协会存档正文逐一列明三清神像；苏州市民宗局资料明确记录在三清殿举行太上老君圣诞科仪。没有把旧志中的全部已失配殿都转换为当代奉祀关系。",
+      "tips": [
+        "目的地为观前街的玄妙观；街区游览与进入各殿堂的安排应分别核对。",
+        "三清殿可重点看屋顶、斗拱和中轴布局，勿攀触木构与碑刻。",
+        "庙会、演出和法会属于特定活动，勿将往年公告中的时间直接用作日常开放时段。"
+      ],
+      "nuance": "创建于西晋与三清殿为南宋重建是两组不同年代。道协旧文对三清像高度等细节有明显疑点，本条不采用；历史配殿和旧集市也不一概写作当前现状。",
+      "sources": [
+        "src-tao-xuanmiao-association-archive",
+        "src-tao-xuanmiao-architecture",
+        "src-tao-xuanmiao-market",
+        "src-tao-xuanmiao-laozi"
+      ]
+    },
+    {
+      "id": "guangzhou-sanyuan",
+      "name": "广州三元宫",
+      "aliases": [
+        "三元宫",
+        "越岗院",
+        "越冈院"
+      ],
+      "city": "广东·广州",
+      "region": "广东",
+      "type": "道观",
+      "summary": "越秀山南麓的三元宫依循着山势展开，主奉天、地、水三官，并保存鲍姑信仰与岭南道医记忆。山门王灵官、三元宝殿及老君、吕祖等殿堂，让这座古观呈现出多层奉祀与城市历史。",
+      "storyTitle": "三元宝殿之外，还有鲍姑",
+      "storyParagraphs": [
+        "三元宫前身为东晋越冈院，明末改奉三元大帝后沿用今名。三元就是天、地、水三官，在信仰中分别关联赐福、赦罪与解厄；这些是宗教职能的表达。清代宫观继续扩建，沿越秀山南麓的坡地，形成层层登临的院落。",
+        "这座宫观另一条重要线索是鲍姑。地方记述把她与葛洪、艾灸和行医济世联系起来，后人又以鲍仙姑之名奉祀。红脚艾、古井治病的故事含有神化成分，但鲍姑殿及延续的纪念活动，确实保存着广州人的道医文化记忆。",
+        "穿过奉王灵官的山门，主殿为三元宝殿，其后又有老君殿，东侧另见吕祖殿的历史记述。如今三元宫还在鲍姑诞开展义诊、义灸和社区慰问。宫观的公共生活，因而既有节庆礼仪，也有延续济世传统的现代慈善活动。"
+      ],
+      "deities": [
+        "tianguan",
+        "diguan",
+        "shuiguan",
+        "wanglingguan",
+        "laojun",
+        "lvdongbin"
+      ],
+      "unprofiledDeities": [
+        "鲍姑"
+      ],
+      "associationNote": "三元宝殿主奉天、地、水三官；地方志另记山门王灵官像、老君殿、吕祖殿及鲍姑殿。三官与三清是不同的尊神组合，鲍姑另有岭南道医信仰传统。",
+      "tips": [
+        "位于越秀区应元路，宫观依山而建，入内需走较多石阶。",
+        "主殿三元大帝与三清、玉皇并非同一组神祇，可对照殿名辨认。",
+        "鲍姑诞义诊与三元节庆有专门安排，参加前查当年公告；古井与雕刻宜观赏而不触摸。"
+      ],
+      "nuance": "鲍姑行医的地方记忆与红艾治病的神话叙事需分别理解，不据传说提供疗效承诺。鲍姑井的位置也经历后世指认，不能直接当作东晋原井。",
+      "sources": [
+        "src-tao-sanyuan-yuexiu",
+        "src-tao-sanyuan-gazetteer",
+        "src-tao-sanyuan-charity"
+      ]
+    },
+    {
+      "id": "kunming-taihe-jindian",
+      "name": "昆明太和宫金殿",
+      "aliases": [
+        "太和宫金殿",
+        "昆明金殿",
+        "铜瓦寺",
+        "太和宫"
+      ],
+      "city": "云南·昆明",
+      "region": "云南",
+      "type": "道观",
+      "summary": "昆明鸣凤山上的太和宫以铜铸真武殿闻名，殿宇仿木构而用铜铸造，因光泽得名金殿。它连接明代云南对武当真武信仰的追慕、清代重铸的历史，以及延续四百余年的正月初九庙会。",
+      "storyTitle": "把武当的真武信仰铸进铜殿",
+      "storyParagraphs": [
+        "明万历三十年，云南巡抚陈用宾与道士徐正元等人在鸣凤山营建太和宫，仿照武当的建筑形式铸造铜殿，奉北极真武。道教研究资料引用陈用宾的建宫碑记说明其过程，这条线索比后世仙人指点的传说更接近建置史料。",
+        "最初的铜殿后来迁往鸡足山，如今鸣凤山所见者，是清康熙十年吴三桂主持重铸的金殿。殿内供铜铸真武帝君，柱、门与屋顶构件也呈现传统木构的外观。所谓金殿指其铜质光泽，并不是用黄金建造的一座宫殿。",
+        "金殿的历史也延伸到山脚的民间生活。正月初九庙会已有四百余年的传承，二〇一三年列入云南省非物质文化遗产保护名录。游人拾级登山时，既会遇到铜殿和碑铭，也能从庙会中的花木、手艺与地方小吃读到昆明习俗。"
+      ],
+      "deities": [
+        "zhenwu"
+      ],
+      "unprofiledDeities": [],
+      "associationNote": "香港道教联合会刊载的研究正文引用建宫碑记，明确铜殿供奉北极真武；另一篇研究记载现存金殿中央真武铜像。仅建立直接奉祀关联，吕洞宾指点建宫的传说不转换为本殿主祀关系。",
+      "tips": [
+        "以昆明鸣凤山金殿为目的地，避免与湖北武当山太和宫金殿混淆。",
+        "登山可沿天门与太和宫建筑群观察空间递进，铜构件、碑铭与基座请勿攀触。",
+        "正月初九庙会与平日游览体验不同；人流、活动及开放路线以景区当年公告为准。"
+      ],
+      "nuance": "金殿是铜殿；明代初建铜殿与清代现存重铸殿不可混为同一件建筑。这里只介绍宗教建筑及信仰遗产，不将文物景区直接等同于现行宗教活动场所管理身份。",
+      "sources": [
+        "src-tao-jindian-inscriptions",
+        "src-tao-jindian-culture",
+        "src-tao-jindian-fair"
+      ]
+    },
+    {
+      "id": "macau-sanba-nazha",
+      "name": "澳门大三巴哪吒庙",
+      "aliases": [
+        "大三巴哪咤庙",
+        "哪咤庙（大三巴）",
+        "哪吒庙（大三巴）"
+      ],
+      "city": "澳门·澳门",
+      "region": "澳门",
+      "type": "民间庙宇",
+      "summary": "大三巴牌坊后侧的哪吒庙始建于一八八八年，依旧城墙而立，以小巧的两进建筑奉祀哪吒。它既是澳门历史城区的文化景观，也是街坊传承哪吒诞、出巡及儿童守护信俗的重要场所。",
+      "storyTitle": "牌坊身后，街坊守着一座小庙",
+      "storyParagraphs": [
+        "澳门官方文保资料记载，大三巴哪吒庙创建于一八八八年，一九〇一年改建，奉祀哪吒。它紧贴旧城墙，门厅和正殿组成两进，中间却没有天井。小庙与圣保禄教堂遗址并置，留下当地不同宗教文化共处的鲜明景观。",
+        "建庙的民间故事与疫症记忆相连：相传邻里梦见孩童传授草药，因感念哪吒庇佑而立庙。应把它读作街坊解释庙宇由来的传说，不能据此认定疫情由神力终止。哪吒在此也有儿童守护神的地方角色，超出通俗小说中的武将形象。",
+        "每年农历五月十八，街坊以哪吒诞、出巡等活动延续共同记忆。二〇一二年开幕的哪吒展馆展示銮舆、幢幡、印符和节庆旧照，让访客看到仪式如何代代传承；澳门哪吒信俗于二〇一四年列入国家级非物质文化遗产名录。"
+      ],
+      "deities": [
+        "nezha"
+      ],
+      "unprofiledDeities": [],
+      "associationNote": "澳门官方文保正文明确庙内供奉哪吒，属民间哪吒信俗场所；本条不因神祇具有佛道融合背景便将整座庙改列为道观。",
+      "tips": [
+        "小庙在大三巴牌坊后侧、旧城墙旁，适合连同周边遗产点步行参观。",
+        "庙宇与旁边哪吒展馆有各自的开放安排，出发前分别核对。",
+        "节庆及上契等仪式属于在地信众生活；拍摄前征得同意，勿妨碍参拜与出巡路线。"
+      ],
+      "nuance": "官方资料中的哪咤、哪吒为同一庙名的不同写法。疫症显灵与儿童上契庇护属于信俗叙事；不将传说用作医学结论，也不混同澳门另一座柿山哪吒古庙。",
+      "sources": [
+        "src-tao-macau-worldheritage",
+        "src-tao-macau-temple-story",
+        "src-tao-macau-gallery"
+      ]
+    },
+    {
+      "id": "lhasa-dazhao",
+      "name": "拉萨大昭寺",
+      "aliases": [
+        "大昭寺",
+        "祖拉康",
+        "觉康"
+      ],
+      "city": "西藏·拉萨",
+      "region": "西藏",
+      "type": "佛寺",
+      "summary": "从释迦牟尼十二岁等身像，到门前的唐蕃会盟碑，大昭寺把朝圣、城市与交流史连在一起。沿回廊看壁画，再读建寺传说，能分辨古老信仰如何塑造拉萨的中心。",
+      "storyTitle": "一尊佛像与一座城的中心",
+      "storyParagraphs": [
+        "大昭寺始建于七世纪中叶的吐蕃时期，后来经过多次修建扩充。寺内受到尊崇的释迦牟尼十二岁等身像，与文成公主入藏的记忆相连；不同历史阶段的建筑、木雕与壁画，也让寺院成为跨地域文化交汇的见证。",
+        "关于寺址，流传着白山羊驮土填湖的故事：湖泊被填平后，佛殿才得以兴建。寺院旧名与山羊、泥土之间的解释，也属于这套地方叙事。它表达了人们对圣地起源的想象，应与可考的营建史分别阅读。",
+        "以主尊佛殿为中心的囊廓、环寺的八廓，以及范围更大的林廓，组成了不同层次的转经空间。门前唐蕃会盟碑则留下另一种历史证据；把碑刻、壁画与人的行走放在一起看，便能理解寺院为何深嵌城市生活。"
+      ],
+      "deities": [
+        "shijia"
+      ],
+      "unprofiledDeities": [
+        "宗喀巴",
+        "班丹拉姆"
+      ],
+      "associationNote": "释迦牟尼关联主殿十二岁等身像；宗喀巴与班丹拉姆见官方殿堂记载。这里只列本条采用的关联，未穷尽现供尊像。",
+      "tips": [
+        "先确认主尊与殿名，再比较壁画中的建寺叙事",
+        "看唐蕃会盟碑时留意藏汉文字与立碑年代",
+        "在回廊慢行，尊重现场转经秩序与拍摄规定"
+      ],
+      "nuance": "填湖、山羊驮土与公主选址属于传说层。官方资料对具体建寺缘由也有不同叙述，本条采用七世纪中叶的宽口径年代。",
+      "sources": [
+        "regional_dazhao_wsb",
+        "regional_dazhao_lasa"
+      ]
+    },
+    {
+      "id": "lhasa-zhebang",
+      "name": "拉萨哲蚌寺",
+      "aliases": [
+        "哲蚌寺",
+        "白登哲蚌寺"
+      ],
+      "city": "西藏·拉萨",
+      "region": "西藏",
+      "type": "佛寺",
+      "summary": "白色寺院沿山坡展开，措钦大殿、札仓和辩经场共同构成一座学修之城。哲蚌寺的历史可从宗喀巴弟子建寺读起，雪顿节展开的释迦牟尼唐卡又呈现另一种观看佛像的方式。",
+      "storyTitle": "从米堆之名到山坡上的展佛",
+      "storyParagraphs": [
+        "哲蚌寺于一四一六年由宗喀巴弟子绛央曲杰扎西班丹创建，位于拉萨西郊根培乌孜山下。其藏语名称含有米堆的意思，层层白墙依山铺开，也让名字显得格外直观；寺院后来成为格鲁派重要的学修中心。",
+        "寺内的札仓即经学院，官方介绍记述了从七大札仓到四大札仓的调整。大经堂之外，辩经场同样值得停留：僧人通过研习、问答与辩论深化理解。这里的故事主要来自教育制度与建筑空间，无须另添神迹。",
+        "每逢雪顿节，哲蚌寺举行展佛活动，巨幅释迦牟尼唐卡在山坡徐徐展开。佛像因而不只存在于固定佛龛，也通过织绣、搬运、展开与礼敬进入公共节日；日常游寺与节日展佛，应当视作不同的观看情境。"
+      ],
+      "deities": [
+        "shijia"
+      ],
+      "unprofiledDeities": [
+        "宗喀巴"
+      ],
+      "associationNote": "释迦牟尼明确关联雪顿节展佛唐卡，不能据此认定为所有殿堂的主供；宗喀巴为建寺师承关联。",
+      "tips": [
+        "先读措钦大殿与札仓名称，理解各自用途",
+        "如遇辩经，安静旁观并服从现场边界提示",
+        "展佛日期与开放范围请查寺院当年的公告"
+      ],
+      "nuance": "本条不把寺院师承、节日唐卡与日常殿堂供奉混写。官方旧文中的规模数字口径不一，故未采用世界最大等排名。",
+      "sources": [
+        "regional_zhebang_wsb",
+        "regional_zhebang_zhanfo"
+      ]
+    },
+    {
+      "id": "xining-taersi",
+      "name": "青海塔尔寺",
+      "aliases": [
+        "塔尔寺",
+        "衮本贤巴林",
+        "衮本"
+      ],
+      "city": "青海·西宁湟中",
+      "region": "青海",
+      "type": "佛寺",
+      "summary": "先有塔，后有寺的名字，将宗喀巴故里的记忆保存在莲花山间。塔尔寺的酥油花、壁画与堆绣让佛教故事变成可观看的工艺，也提醒人们把建塔传说与历次营建分别理解。",
+      "storyTitle": "一座塔与不断重做的酥油花",
+      "storyParagraphs": [
+        "塔尔寺位于今西宁市湟中区鲁沙尔镇，是格鲁派创始人宗喀巴的诞生地。官方资料将寺院营建起点记为一五六〇年，又记录更早的莲聚塔传统；一五七七年增建弥勒殿，先塔后寺的次序解释了汉语寺名。",
+        "当地传说将宗喀巴出生、白旃檀树与叶上显现佛像连在一起，并讲述母亲因思念远行的儿子而建塔。树叶显像是宗教传说中的神异情节；母子叙事则使一座纪念塔具有亲近的情感，不能将两者都当作可证史实。",
+        "酥油花与壁画、堆绣合称塔尔寺三绝。国家级非遗资料记载，酥油花由艺僧师徒传承，题材包括释迦牟尼、莲花生与宗喀巴故事。作品需要不断制作更新，因此观者看到的既是佛教图像，也是延续中的手艺。"
+      ],
+      "deities": [
+        "mile",
+        "shijia"
+      ],
+      "unprofiledDeities": [
+        "宗喀巴",
+        "莲花生"
+      ],
+      "associationNote": "弥勒关联官方记载的历史弥勒殿及藏语寺名；释迦牟尼、莲花生与宗喀巴关联有记录的酥油花题材，宗喀巴另有祖师纪念关联，均非完整现供清单。",
+      "tips": [
+        "将莲聚塔传统与寺院后来扩建的时间分开看",
+        "对照酥油花、壁画、堆绣的材料与立体效果",
+        "观看酥油花时勿触碰作品，并依现场规定拍摄"
+      ],
+      "nuance": "叶上显像属于传说；弥勒的寺名、殿名关联与某年酥油花题材，不应推定为固定主供或每年必展内容。",
+      "sources": [
+        "regional_taer_guinan",
+        "regional_taer_huangzhong",
+        "regional_taer_ich"
+      ]
+    },
+    {
+      "id": "xiahe-labuleng",
+      "name": "甘肃拉卜楞寺",
+      "aliases": [
+        "拉卜楞寺",
+        "扎西奇寺"
+      ],
+      "city": "甘肃·甘南夏河",
+      "region": "甘肃",
+      "type": "佛寺",
+      "summary": "大夏河畔，学院、经堂、佛殿与转经长廊组成拉卜楞寺的日常。这里的线索不仅是佛像，也是一世嘉木样建寺后逐渐形成的学修制度，能看见宗教教育与建筑如何互相塑造。",
+      "storyTitle": "大夏河畔生长出的学修之城",
+      "storyParagraphs": [
+        "拉卜楞寺于一七〇九年由第一世嘉木样创建，位于今天甘肃夏河县的大夏河畔。寺名与藏语中表示活佛府邸的拉章有关，后来成为整座寺院的通称；建寺与历代扩建的记载，构成这里可追索的历史主线。",
+        "闻思、医学、时轮、喜金刚以及上续部、下续部六大学院，使寺院成为兼有多种学修内容的空间。穿行经堂、讲经场与藏经建筑之间，可以把宏大的殿宇还原为具体的学习生活，而不只将其视为风景。",
+        "转经长廊沿寺院外围延展，石、木、土等材料构成的建筑又各有色彩与用途。现代文物修缮报道还记有弥勒佛殿等工程。由此可见寺院并非一次建成后停留不变，而在使用、维护和传承中延续至今。"
+      ],
+      "deities": [
+        "mile"
+      ],
+      "unprofiledDeities": [
+        "第一世嘉木样"
+      ],
+      "associationNote": "弥勒关联政府文物修缮报道明确命名的弥勒佛殿；第一世嘉木样为创寺祖师关联。此处未核定各殿当前全部供奉。",
+      "tips": [
+        "先用六大学院的名称理解寺院的不同功能",
+        "沿转经长廊观察行进方向并留出礼敬空间",
+        "进入经堂前确认开放范围和拍摄规定"
+      ],
+      "nuance": "本条以有据的创建、教育制度和修缮史为线索；各官方资料的面积、殿堂数量与开放年代存在口径差异，未据此作排名。",
+      "sources": [
+        "regional_labuleng_xiahe",
+        "regional_labuleng_survey",
+        "regional_labuleng_repair"
+      ]
+    },
+    {
+      "id": "zhengding-longxing",
+      "name": "河北正定隆兴寺",
+      "aliases": [
+        "隆兴寺",
+        "龙藏寺",
+        "龙兴寺",
+        "大佛寺"
+      ],
+      "city": "河北·石家庄正定",
+      "region": "河北",
+      "type": "佛寺",
+      "summary": "同是观音，隆兴寺里既有高大的铜铸千手像，也有自在恬静的五彩悬塑。沿宋代寺院布局前行，再看隋碑与后世迁入的毗卢佛，能读出一座古刹叠加的艺术年代。",
+      "storyTitle": "两种观音与层层叠加的古寺",
+      "storyParagraphs": [
+        "隆兴寺始建于隋开皇六年，初名龙藏寺，后来又称龙兴寺，清代改用今名。寺院在北宋经历大规模营建，形成重要的宋代寺院建筑格局。今天沿中轴行走，看到的却也包括后世修补、重建和迁入的文物。",
+        "大悲阁的铜铸千手观音与摩尼殿后壁的彩色悬塑观音，提供了两种很不相同的视觉经验。前者强调高大、繁复的臂手与救度形象，后者姿态自在。两像属于同一菩萨的不同表现，不必另编相互竞争的神话。",
+        "龙藏寺碑留下隋代书法的线索，转轮藏阁又让经典的保存方式变得可见；寺后毗卢殿及铜佛则来自崇国寺的迁建。逐项辨认年代与来历，比把整座寺院都想象成隋代原物，更能看见文物保存的真实过程。"
+      ],
+      "deities": [
+        "guanyin"
+      ],
+      "unprofiledDeities": [
+        "毗卢佛"
+      ],
+      "associationNote": "观音关联大悲阁铜像与摩尼殿悬塑；毗卢佛关联由崇国寺迁入的文物。此为文物图像关联，不代表对当前全部宗教供奉的调查。",
+      "tips": [
+        "比较大悲阁与摩尼殿两种观音的姿态和材料",
+        "读龙藏寺碑说明，留意寺名变化与书法年代",
+        "观察转轮藏结构时以现场文物保护边界为准"
+      ],
+      "nuance": "创寺年代、现存建筑年代与造像年代各不相同；大悲阁曾按宋代规格重建，毗卢殿及铜佛也有迁入背景。",
+      "sources": [
+        "regional_longxing_sjz",
+        "regional_hebei_relics",
+        "regional_longxing_xinhua"
+      ]
+    },
+    {
+      "id": "chengde-puning",
+      "name": "承德普宁寺",
+      "aliases": [
+        "普宁寺",
+        "大佛寺"
+      ],
+      "city": "河北·承德",
+      "region": "河北",
+      "type": "佛寺",
+      "summary": "大乘之阁里的木雕千手千眼观音，是普宁寺最鲜明的形象。汉藏结合的建筑、清代碑刻与邻近经学院，把这座皇家寺院放进承德的政治、信仰和文化交流史中。",
+      "storyTitle": "大乘之阁内的千手千眼",
+      "storyParagraphs": [
+        "普宁寺始建于一七五五年，是承德避暑山庄周围皇家寺庙的重要一座。寺名寄托普遍安宁的愿望，建筑呈现汉藏结合的面貌；寺内碑刻又将营建与清代边疆政治联系起来，使礼佛空间同时成为历史文本。",
+        "大乘之阁内的千手千眼观音以多种木材组合雕成，外施金漆。中央双手合十，两侧展开多臂，手中持有不同法器，体现观音救度众生的图像传统。这里可以观察造像工艺和象征表达，不宜把夸大的尺度当成神迹。",
+        "普宁寺与邻近普佑寺常被合称为同一景区，但二者有各自的营建年代和空间功能。普佑寺曾作研习佛教典籍的经学院；将礼敬主像、碑文阅读与教育空间相互对照，才能理解皇家寺庙群并非单一用途。"
+      ],
+      "deities": [
+        "guanyin"
+      ],
+      "unprofiledDeities": [
+        "无量寿佛"
+      ],
+      "associationNote": "观音关联大乘阁千手千眼木雕主像；河北省文物局资料记其冠上另有无量寿佛，本条保留该尊格原称，未映射为阿弥陀佛。",
+      "tips": [
+        "在允许的视角比较观音合十手与两侧持物",
+        "结合碑亭三通碑刻阅读清代营建背景",
+        "留意普宁寺和普佑寺各自的名称及开放边界"
+      ],
+      "nuance": "不同官方介绍对像高采用不同测量范围，故不列精确高度或世界排名；普宁寺与普佑寺也不应混作同一建寺年份。",
+      "sources": [
+        "regional_puning_chengde",
+        "regional_puning_neac",
+        "regional_hebei_relics"
+      ]
+    },
+    {
+      "id": "guangzhou-guangxiao",
+      "name": "广州光孝寺",
+      "aliases": [
+        "光孝寺",
+        "报恩光孝禅寺",
+        "制止寺"
+      ],
+      "city": "广东·广州",
+      "region": "广东",
+      "type": "佛寺",
+      "summary": "菩提树、瘗发塔与南汉铁塔，让光孝寺的历史有了可寻找的坐标。六祖惠能的受戒记忆尤其深入人心；循着寺名、建筑和高僧往来阅读，也能看见岭南佛教的交流传统。",
+      "storyTitle": "树下的受戒记忆与南汉铁塔",
+      "storyParagraphs": [
+        "光孝寺位于广州老城，寺志将其前身追溯到王府与虞翻旧宅，后来施宅建寺，寺名也多次变化。南宋定名报恩光孝禅寺，沿用至今；这些寺志记忆与现存古建，共同说明此地经历了漫长而复杂的转变。",
+        "六祖惠能在这里落发受戒的记忆，使菩提树和瘗发塔成为重要线索。文物介绍将塔与纪念剃度联系起来，塔中埋发则以据说表述。观看时可把可见的塔、碑与树同祖师故事并读，不将纪念传统直接当作考古结论。",
+        "寺内东西铁塔分别铸于南汉时期，佛龛与千佛题材保留了早期金属铸造的面貌；西塔后来受损，现存形态并非最初全貌。加上大雄宝殿与多位中外高僧的驻锡记忆，光孝寺的意义也超出了单一祖师传说。"
+      ],
+      "deities": [],
+      "unprofiledDeities": [
+        "六祖惠能",
+        "菩提达摩"
+      ],
+      "associationNote": "本条已核实的关联重点为六祖惠能与菩提达摩的祖师史迹。所用官方文物资料未逐尊确认当前大殿造像，故暂不强配既有佛菩萨人物。",
+      "tips": [
+        "把瘗发塔与六祖殿的说明放在一起阅读",
+        "比较东西铁塔的佛龛、层数及保存状态",
+        "沿中轴看大雄宝殿，再寻找周边高僧史迹"
+      ],
+      "nuance": "未有羊城先有光孝是地方民谚，不能用来断定建城与建寺先后；虞翻旧宅、达摩驻锡等叙事须结合文献层次阅读。",
+      "sources": [
+        "regional_guangxiao_heritage",
+        "regional_guangxiao_yuexiu"
+      ]
+    },
+    {
+      "id": "quanzhou-chengtian",
+      "name": "泉州承天寺",
+      "aliases": [
+        "承天寺",
+        "南禅寺",
+        "月台寺",
+        "能仁寺"
+      ],
+      "city": "福建·泉州",
+      "region": "福建",
+      "type": "佛寺",
+      "summary": "由留从效南园转成的承天寺，把闽南古刹、园林与海外僧俗的记忆放在一起。这里既能寻找阿弥陀佛和观音的文物线索，也能听到龙王井浮木建寺的地方传说。",
+      "storyTitle": "南园、浮木传说与再建的寺院",
+      "storyParagraphs": [
+        "承天寺前身是五代留从效的南园，建寺后初名南禅寺，北宋景德四年获赐承天之名，又有月台寺的别称。官方介绍对五代始建的具体纪年表述略有差别，因此从南园到寺院的转变，比锁定单一年份更稳妥。",
+        "地方传说讲述建寺缺少木材，一位和尚向闽北山主化缘，施法折断杉梢，再让木材从寺中龙王井浮出。这个故事让远距离运输化为神奇场景，也保留了大工程筹材的想象；它属于传说，不是井中浮木的实证记录。",
+        "寺院历经修葺，二十世纪八十年代又在侨僧和信众支持下重建。政府资料记有阿弥陀佛铜像与观音等文物，弘一法师驻锡的月台别院也留有痕迹。今日的闹市山林，是古物、祖师记忆和近现代重建叠合的结果。"
+      ],
+      "deities": [
+        "shijia",
+        "yaoshi",
+        "amituo",
+        "guanyin",
+        "wenshu",
+        "puxian",
+        "dizang",
+        "mile",
+        "wei_tuo",
+        "luohan",
+        "longwang"
+      ],
+      "unprofiledDeities": [
+        "普庵祖师"
+      ],
+      "associationNote": "泉州市民族与宗教事务局的场所介绍逐项记载三如来、四大菩萨、弥勒、韦驮和十八罗汉，并提到普庵祖师及龙王殿。该文发布于2007年，列为有出处的图像与殿堂关联，非2026年现供全清单。",
+      "tips": [
+        "从弥勒殿走向大雄宝殿，比较入口与主殿组合",
+        "寻找阿弥陀佛铜像说明，分辨古物与后来建筑",
+        "读南园和月台别院资料，再回看浮木建寺传说"
+      ],
+      "nuance": "五代始建纪年在官方资料中有宽窄不同的说法；龙王井浮木与飞来塔均属传说，寺院现貌亦包含近现代重建。",
+      "sources": [
+        "regional_chengtian_religion",
+        "regional_chengtian_tourism",
+        "regional_chengtian_2023"
+      ]
+    },
     {
       "id": "wudang",
       "name": "武当山宫观群",
@@ -7308,6 +8814,86 @@ window.ATLAS_DATA = {
       "width": 825,
       "height": 1100,
       "depictionType": "本尊图像"
+    },
+    {
+      "id": "temple-shaolin-dec1",
+      "templeName": "少林寺",
+      "title": "河南登封少林寺山门",
+      "filename": "temple-shaolin-dec1.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20241103_Gate_of_Shaolin_Temple.jpg",
+      "credit": "Windmemories 摄影；Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "depicts": [],
+      "kind": "寺观实拍",
+      "note": "2024年11月实景；河南登封少林寺山门。",
+      "changes": "按原始 EXIF 方向转正、等比缩小并转换为 WebP；未裁切、增绘或移除内容。",
+      "width": 1400,
+      "height": 933,
+      "sizeBytes": 366150,
+      "photoDate": "2024-11-03 14:48:24",
+      "sourceFileTitle": "20241103 Gate of Shaolin Temple.jpg",
+      "originalSha256": "f1660d32165dba309d38c8655ff9e15b81651ce8c1769a0ddf0d76560243065b"
+    },
+    {
+      "id": "temple-daciensi-dec1",
+      "templeName": "大慈恩寺（大雁塔）",
+      "title": "西安大慈恩寺内的大雁塔",
+      "filename": "temple-daciensi-dec1.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xian_Giant_Wild_Goose_Pagoda_02.jpg",
+      "credit": "KQuhen 摄影；Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "depicts": [],
+      "kind": "寺观实拍",
+      "note": "2016年4月实景；陕西西安大慈恩寺内大雁塔。",
+      "changes": "按原始 EXIF 方向转正、等比缩小并转换为 WebP；未裁切、增绘或移除内容。",
+      "width": 1400,
+      "height": 933,
+      "sizeBytes": 218074,
+      "photoDate": "2016-04-22 11:32:21",
+      "sourceFileTitle": "Xian Giant Wild Goose Pagoda 02.jpg",
+      "originalSha256": "23695e4155fea3ea39e4844b48b179a01fa2a6b718b2e5669bf3d7d6e65d725a"
+    },
+    {
+      "id": "temple-guoqing-dec1",
+      "templeName": "天台国清寺",
+      "title": "浙江天台国清寺与远处隋塔",
+      "filename": "temple-guoqing-dec1.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guoqing_Temple.jpg",
+      "credit": "RanunculZ 摄影；Wikimedia Commons",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "depicts": [],
+      "kind": "寺观实拍",
+      "note": "2025年2月实景；远处为国清寺隋塔。",
+      "changes": "按原始 EXIF 方向转正、等比缩小并转换为 WebP；未裁切、增绘或移除内容。",
+      "width": 933,
+      "height": 1400,
+      "sizeBytes": 341808,
+      "photoDate": "2025-02-22 10:01:31",
+      "sourceFileTitle": "Guoqing Temple.jpg",
+      "originalSha256": "21bec74a15917b2a61ce6fa4a36bc38b21348d7ba8dfabfe218403219000a400"
+    },
+    {
+      "id": "temple-dangyang-yuquan-dec1",
+      "templeName": "当阳玉泉寺",
+      "title": "湖北当阳玉泉寺山门",
+      "filename": "temple-dangyang-yuquan-dec1.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%BD%93%E9%98%B3%E7%8E%89%E6%B3%89%E5%AF%BA%E5%B1%B1%E9%97%A8.jpg",
+      "credit": "Fxqf 摄影；Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "depicts": [],
+      "kind": "寺观实拍",
+      "note": "2017年8月实景；地点为湖北当阳玉泉寺。",
+      "changes": "按原始 EXIF 方向转正、等比缩小并转换为 WebP；未裁切、增绘或移除内容。",
+      "width": 1400,
+      "height": 788,
+      "sizeBytes": 181866,
+      "photoDate": "2017-08-19 09:52:34",
+      "sourceFileTitle": "当阳玉泉寺山门.jpg",
+      "originalSha256": "cd30ea6bbe7f2c676d4fd31fc2bbf8d2a455b4b08fe56227f2e5387b609448ff"
     }
   ],
   "halls": [
@@ -7681,17 +9267,1230 @@ window.ATLAS_DATA = {
     }
   ],
   "templeCoverage": {
-    "updatedAt": "2026-11-24",
-    "scope": "人物与信仰线索驱动的精选导览",
+    "updatedAt": "2026-12-01",
+    "scope": "有出处的精选导览与1983年历史名录逐项对照",
     "complete": false,
-    "baselineEstablished": false,
+    "baselineEstablished": true,
     "pendingExamples": [
-      "少林寺",
-      "龙虎山天师府",
-      "青城山宫观",
-      "大慈恩寺（大雁塔）",
-      "大昭寺"
+      "阿育王寺",
+      "苏州西园戒幢寺",
+      "武汉归元寺",
+      "南岳祝圣寺",
+      "罗浮山冲虚古观"
     ],
-    "limitation": "尚未按全国重要寺观名录建立完整对照基线，也未逐殿核验各处现存供奉；收录数量不能换算为全国覆盖率。"
+    "limitation": "已建立1983年特定范围163项历史名录的逐项对照，分别标注独立导览、山域总览与待补；这不是现行全国寺观全集。藏传佛教、港澳台与民间庙宇等同时另行收集，各处现存供奉仍需逐殿核验。"
+  },
+  "templeBaseline": {
+    "title": "1983年重点寺观历史名录对照",
+    "source": "https://zh.wikisource.org/zh-hans/国务院批转国务院宗教事务局《关于确定汉族地区佛道教全国重点寺观的报告》的通知",
+    "year": 1983,
+    "updatedAt": "2026-12-01",
+    "note": "参照国发〔1983〕60号附件的维基文库录本，部分地名作阅读性简化。此为历史、特定范围的163项对照，不是现行全国寺观全集；未纳入这份历史名单的法门寺、藏传佛教寺院、港澳台及民间信仰庙宇另行研究。名录对照不代表已完成逐殿供奉核验。",
+    "records": [
+      {
+        "id": "historical-1983-1",
+        "name": "广济寺",
+        "region": "北京",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-2",
+        "name": "法源寺",
+        "region": "北京",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-3",
+        "name": "佛牙舍利塔",
+        "region": "北京",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-4",
+        "name": "广化寺",
+        "region": "北京",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-5",
+        "name": "通教寺",
+        "region": "北京",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-6",
+        "name": "雍和宫",
+        "region": "北京",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "beijing-yonghe"
+      },
+      {
+        "id": "historical-1983-7",
+        "name": "西黄寺",
+        "region": "北京",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-8",
+        "name": "大悲院",
+        "region": "天津",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "tianjin-dabei"
+      },
+      {
+        "id": "historical-1983-9",
+        "name": "正定临济塔院",
+        "region": "河北",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-10",
+        "name": "承德普宁寺",
+        "region": "河北",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "chengde-puning"
+      },
+      {
+        "id": "historical-1983-11",
+        "name": "太原崇善寺",
+        "region": "山西",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-12",
+        "name": "大同上华严寺",
+        "region": "山西",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-13",
+        "name": "交城玄中寺",
+        "region": "山西",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-14",
+        "name": "五台山显通寺",
+        "region": "山西",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "wutai"
+      },
+      {
+        "id": "historical-1983-15",
+        "name": "五台山塔院寺",
+        "region": "山西",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "wutai"
+      },
+      {
+        "id": "historical-1983-16",
+        "name": "五台山菩萨顶",
+        "region": "山西",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "wutai"
+      },
+      {
+        "id": "historical-1983-17",
+        "name": "五台山殊像寺",
+        "region": "山西",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "wutai"
+      },
+      {
+        "id": "historical-1983-18",
+        "name": "五台山罗睺寺",
+        "region": "山西",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "wutai"
+      },
+      {
+        "id": "historical-1983-19",
+        "name": "五台山金阁寺",
+        "region": "山西",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "wutai"
+      },
+      {
+        "id": "historical-1983-20",
+        "name": "五台山广宗寺",
+        "region": "山西",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "wutai"
+      },
+      {
+        "id": "historical-1983-21",
+        "name": "五台山碧山寺",
+        "region": "山西",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "wutai"
+      },
+      {
+        "id": "historical-1983-22",
+        "name": "五台山十方堂",
+        "region": "山西",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "wutai"
+      },
+      {
+        "id": "historical-1983-23",
+        "name": "五台山黛螺顶",
+        "region": "山西",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "wutai"
+      },
+      {
+        "id": "historical-1983-24",
+        "name": "五台山观音洞",
+        "region": "山西",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "wutai"
+      },
+      {
+        "id": "historical-1983-25",
+        "name": "沈阳般若寺",
+        "region": "辽宁",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-26",
+        "name": "沈阳慈恩寺",
+        "region": "辽宁",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-27",
+        "name": "长春般若寺",
+        "region": "吉林",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-28",
+        "name": "长春地藏寺",
+        "region": "吉林",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-29",
+        "name": "吉林观音古刹",
+        "region": "吉林",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-30",
+        "name": "哈尔滨极乐寺",
+        "region": "黑龙江",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-31",
+        "name": "玉佛寺",
+        "region": "上海",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "shanghai-yufo"
+      },
+      {
+        "id": "historical-1983-32",
+        "name": "静安寺",
+        "region": "上海",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-33",
+        "name": "龙华寺",
+        "region": "上海",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-34",
+        "name": "沉香阁",
+        "region": "上海",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-35",
+        "name": "圆明讲堂",
+        "region": "上海",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-36",
+        "name": "南京灵谷寺",
+        "region": "江苏",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-37",
+        "name": "南京栖霞寺",
+        "region": "江苏",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "nanjing_qixia"
+      },
+      {
+        "id": "historical-1983-38",
+        "name": "苏州寒山寺",
+        "region": "江苏",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "suzhou_hanshan"
+      },
+      {
+        "id": "historical-1983-39",
+        "name": "苏州西园戒幢寺",
+        "region": "江苏",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-40",
+        "name": "苏州灵岩山寺",
+        "region": "江苏",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-41",
+        "name": "镇江金山江天寺",
+        "region": "江苏",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "zhenjiang_jinshan"
+      },
+      {
+        "id": "historical-1983-42",
+        "name": "镇江焦山定慧寺",
+        "region": "江苏",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-43",
+        "name": "常州天宁寺",
+        "region": "江苏",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-44",
+        "name": "常熟虞山兴福寺",
+        "region": "江苏",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-45",
+        "name": "南通广教寺",
+        "region": "江苏",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-46",
+        "name": "扬州大明寺",
+        "region": "江苏",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-47",
+        "name": "邗江高旻寺",
+        "region": "江苏",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-48",
+        "name": "句容隆昌寺",
+        "region": "江苏",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-49",
+        "name": "杭州灵隐寺",
+        "region": "浙江",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "hangzhou-lingyin"
+      },
+      {
+        "id": "historical-1983-50",
+        "name": "杭州净慈寺",
+        "region": "浙江",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "hangzhou_jingci"
+      },
+      {
+        "id": "historical-1983-51",
+        "name": "宁波七塔寺",
+        "region": "浙江",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-52",
+        "name": "天童寺",
+        "region": "浙江",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "ningbo_tiantong"
+      },
+      {
+        "id": "historical-1983-53",
+        "name": "阿育王寺",
+        "region": "浙江",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-54",
+        "name": "新昌大佛寺",
+        "region": "浙江",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-55",
+        "name": "普陀山普济寺",
+        "region": "浙江",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "putuo"
+      },
+      {
+        "id": "historical-1983-56",
+        "name": "普陀山法雨寺",
+        "region": "浙江",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "putuo"
+      },
+      {
+        "id": "historical-1983-57",
+        "name": "普陀山慧济寺",
+        "region": "浙江",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "putuo"
+      },
+      {
+        "id": "historical-1983-58",
+        "name": "天台国清寺（包括智者塔院）",
+        "region": "浙江",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "tiantai_guoqing"
+      },
+      {
+        "id": "historical-1983-59",
+        "name": "天台高明寺",
+        "region": "浙江",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-60",
+        "name": "天台方广寺",
+        "region": "浙江",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-61",
+        "name": "温州江心寺",
+        "region": "浙江",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-62",
+        "name": "合肥明教寺",
+        "region": "安徽",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-63",
+        "name": "安庆迎江寺",
+        "region": "安徽",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-64",
+        "name": "潜山乾元禅寺",
+        "region": "安徽",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-65",
+        "name": "琅琊寺",
+        "region": "安徽",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-66",
+        "name": "芜湖广济寺",
+        "region": "安徽",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-67",
+        "name": "九华山化城寺",
+        "region": "安徽",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "jiuhua"
+      },
+      {
+        "id": "historical-1983-68",
+        "name": "九华山肉身殿",
+        "region": "安徽",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "jiuhua"
+      },
+      {
+        "id": "historical-1983-69",
+        "name": "九华山百岁宫",
+        "region": "安徽",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "jiuhua"
+      },
+      {
+        "id": "historical-1983-70",
+        "name": "九华山甘露寺",
+        "region": "安徽",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "jiuhua"
+      },
+      {
+        "id": "historical-1983-71",
+        "name": "九华山祗园寺",
+        "region": "安徽",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "jiuhua"
+      },
+      {
+        "id": "historical-1983-72",
+        "name": "九华山天台寺",
+        "region": "安徽",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "jiuhua"
+      },
+      {
+        "id": "historical-1983-73",
+        "name": "九华山旃檀林",
+        "region": "安徽",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "jiuhua"
+      },
+      {
+        "id": "historical-1983-74",
+        "name": "九华山慧居寺",
+        "region": "安徽",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "jiuhua"
+      },
+      {
+        "id": "historical-1983-75",
+        "name": "九华山上禅堂",
+        "region": "安徽",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "jiuhua"
+      },
+      {
+        "id": "historical-1983-76",
+        "name": "福州涌泉寺",
+        "region": "福建",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-77",
+        "name": "福州西禅寺",
+        "region": "福建",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-78",
+        "name": "福州林阳寺",
+        "region": "福建",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-79",
+        "name": "福州地藏寺",
+        "region": "福建",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-80",
+        "name": "雪峰崇圣寺",
+        "region": "福建",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-81",
+        "name": "厦门南普陀寺",
+        "region": "福建",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "xiamen-nanputuo"
+      },
+      {
+        "id": "historical-1983-82",
+        "name": "莆田广化寺",
+        "region": "福建",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-83",
+        "name": "莆田囊山慈寿寺",
+        "region": "福建",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-84",
+        "name": "莆田光孝寺",
+        "region": "福建",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-85",
+        "name": "福清万福寺",
+        "region": "福建",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-86",
+        "name": "泉州开元寺",
+        "region": "福建",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "quanzhou-kaiyuan"
+      },
+      {
+        "id": "historical-1983-87",
+        "name": "晋江龙山寺",
+        "region": "福建",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-88",
+        "name": "漳州南山寺",
+        "region": "福建",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-89",
+        "name": "宁德支提华严寺",
+        "region": "福建",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-90",
+        "name": "九江能仁寺",
+        "region": "江西",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-91",
+        "name": "九江东林寺",
+        "region": "江西",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-92",
+        "name": "永修真如寺",
+        "region": "江西",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-93",
+        "name": "吉安青原山净居寺",
+        "region": "江西",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-94",
+        "name": "济南千佛山兴国禅寺",
+        "region": "山东",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-95",
+        "name": "青岛湛山寺",
+        "region": "山东",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-96",
+        "name": "洛阳白马寺",
+        "region": "河南",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "luoyang-baima"
+      },
+      {
+        "id": "historical-1983-97",
+        "name": "少林寺",
+        "region": "河南",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "songshan_shaolin"
+      },
+      {
+        "id": "historical-1983-98",
+        "name": "武汉归元寺",
+        "region": "湖北",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-99",
+        "name": "武汉宝通寺",
+        "region": "湖北",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-100",
+        "name": "黄梅五祖寺",
+        "region": "湖北",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-101",
+        "name": "当阳玉泉寺",
+        "region": "湖北",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "dangyang_yuquan"
+      },
+      {
+        "id": "historical-1983-102",
+        "name": "长沙岳麓山寺",
+        "region": "湖南",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-103",
+        "name": "长沙开福寺",
+        "region": "湖南",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "changsha-kaifu"
+      },
+      {
+        "id": "historical-1983-104",
+        "name": "南岳祝圣寺",
+        "region": "湖南",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-105",
+        "name": "南岳福严寺",
+        "region": "湖南",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-106",
+        "name": "南岳南台寺",
+        "region": "湖南",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-107",
+        "name": "南岳上封寺",
+        "region": "湖南",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-108",
+        "name": "广州六榕寺",
+        "region": "广东",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-109",
+        "name": "曲江南华寺",
+        "region": "广东",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-110",
+        "name": "乳源云门寺",
+        "region": "广东",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-111",
+        "name": "肇庆庆云寺",
+        "region": "广东",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-112",
+        "name": "潮阳灵山寺",
+        "region": "广东",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-113",
+        "name": "潮州开元寺",
+        "region": "广东",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-114",
+        "name": "桂平洗石庵",
+        "region": "广西",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-115",
+        "name": "成都昭觉寺",
+        "region": "四川",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-116",
+        "name": "成都文殊院",
+        "region": "四川",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-117",
+        "name": "新都宝光寺",
+        "region": "四川",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-118",
+        "name": "乐山乌尤寺",
+        "region": "四川",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-119",
+        "name": "重庆罗汉寺",
+        "region": "重庆",
+        "type": "佛寺",
+        "status": "pending",
+        "historicalRegion": "四川"
+      },
+      {
+        "id": "historical-1983-120",
+        "name": "重庆慈云寺",
+        "region": "重庆",
+        "type": "佛寺",
+        "status": "pending",
+        "historicalRegion": "四川"
+      },
+      {
+        "id": "historical-1983-121",
+        "name": "梁平双桂堂",
+        "region": "重庆",
+        "type": "佛寺",
+        "status": "pending",
+        "historicalRegion": "四川"
+      },
+      {
+        "id": "historical-1983-122",
+        "name": "峨眉山报国寺",
+        "region": "四川",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "emei"
+      },
+      {
+        "id": "historical-1983-123",
+        "name": "峨眉山万年寺",
+        "region": "四川",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "emei"
+      },
+      {
+        "id": "historical-1983-124",
+        "name": "峨眉山洪椿坪",
+        "region": "四川",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "emei"
+      },
+      {
+        "id": "historical-1983-125",
+        "name": "峨眉山洗象池",
+        "region": "四川",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "emei"
+      },
+      {
+        "id": "historical-1983-126",
+        "name": "峨眉山金顶",
+        "region": "四川",
+        "type": "佛寺",
+        "status": "area",
+        "templeId": "emei"
+      },
+      {
+        "id": "historical-1983-127",
+        "name": "贵阳宏福寺",
+        "region": "贵州",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-128",
+        "name": "贵阳黔明寺",
+        "region": "贵州",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-129",
+        "name": "昆明圆通寺",
+        "region": "云南",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-130",
+        "name": "昆明筇竹寺",
+        "region": "云南",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "kunming-qiongzhu"
+      },
+      {
+        "id": "historical-1983-131",
+        "name": "昆明华亭寺",
+        "region": "云南",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-132",
+        "name": "鸡足山祝圣寺",
+        "region": "云南",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-133",
+        "name": "鸡足山铜瓦殿",
+        "region": "云南",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-134",
+        "name": "西安大慈恩寺",
+        "region": "陕西",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "xian_dacien"
+      },
+      {
+        "id": "historical-1983-135",
+        "name": "西安大兴善寺",
+        "region": "陕西",
+        "type": "佛寺",
+        "status": "guide",
+        "templeId": "xian_daxingshan"
+      },
+      {
+        "id": "historical-1983-136",
+        "name": "西安卧龙寺",
+        "region": "陕西",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-137",
+        "name": "西安广仁寺",
+        "region": "陕西",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-138",
+        "name": "长安兴教寺",
+        "region": "陕西",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-139",
+        "name": "长安香积寺",
+        "region": "陕西",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-140",
+        "name": "长安净业寺",
+        "region": "陕西",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-141",
+        "name": "户县草堂寺",
+        "region": "陕西",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-142",
+        "name": "银川海宝塔寺",
+        "region": "宁夏",
+        "type": "佛寺",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-143",
+        "name": "白云观",
+        "region": "北京",
+        "type": "道观",
+        "status": "guide",
+        "templeId": "baiyun"
+      },
+      {
+        "id": "historical-1983-144",
+        "name": "沈阳太清宫",
+        "region": "辽宁",
+        "type": "道观",
+        "status": "guide",
+        "templeId": "shenyang-taiqing"
+      },
+      {
+        "id": "historical-1983-145",
+        "name": "千山无量观",
+        "region": "辽宁",
+        "type": "道观",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-146",
+        "name": "茅山道院",
+        "region": "江苏",
+        "type": "道观",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-147",
+        "name": "杭州抱朴道院",
+        "region": "浙江",
+        "type": "道观",
+        "status": "guide",
+        "templeId": "hangzhou-baopu"
+      },
+      {
+        "id": "historical-1983-148",
+        "name": "龙虎山天师府",
+        "region": "江西",
+        "type": "道观",
+        "status": "guide",
+        "templeId": "longhushan-tianshifu"
+      },
+      {
+        "id": "historical-1983-149",
+        "name": "崂山太清宫",
+        "region": "山东",
+        "type": "道观",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-150",
+        "name": "泰山碧霞祠",
+        "region": "山东",
+        "type": "道观",
+        "status": "guide",
+        "templeId": "taishan-bixia"
+      },
+      {
+        "id": "historical-1983-151",
+        "name": "嵩山中岳庙",
+        "region": "河南",
+        "type": "道观",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-152",
+        "name": "武汉长春观",
+        "region": "湖北",
+        "type": "道观",
+        "status": "guide",
+        "templeId": "wuhan-changchun"
+      },
+      {
+        "id": "historical-1983-153",
+        "name": "武当山紫霄宫",
+        "region": "湖北",
+        "type": "道观",
+        "status": "area",
+        "templeId": "wudang"
+      },
+      {
+        "id": "historical-1983-154",
+        "name": "武当山太和宫（包括金顶）",
+        "region": "湖北",
+        "type": "道观",
+        "status": "area",
+        "templeId": "wudang"
+      },
+      {
+        "id": "historical-1983-155",
+        "name": "罗浮山冲虚古观",
+        "region": "广东",
+        "type": "道观",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-156",
+        "name": "成都青羊宫",
+        "region": "四川",
+        "type": "道观",
+        "status": "guide",
+        "templeId": "qingyanggong"
+      },
+      {
+        "id": "historical-1983-157",
+        "name": "青城山常道观（包括天师洞）",
+        "region": "四川",
+        "type": "道观",
+        "status": "guide",
+        "templeId": "qingcheng-tianshidong"
+      },
+      {
+        "id": "historical-1983-158",
+        "name": "青城山祖师殿",
+        "region": "四川",
+        "type": "道观",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-159",
+        "name": "西安八仙宫",
+        "region": "陕西",
+        "type": "道观",
+        "status": "guide",
+        "templeId": "xian-baxiangong"
+      },
+      {
+        "id": "historical-1983-160",
+        "name": "楼观台",
+        "region": "陕西",
+        "type": "道观",
+        "status": "guide",
+        "templeId": "louguantai"
+      },
+      {
+        "id": "historical-1983-161",
+        "name": "华山玉泉院",
+        "region": "陕西",
+        "type": "道观",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-162",
+        "name": "华山镇岳宫",
+        "region": "陕西",
+        "type": "道观",
+        "status": "pending"
+      },
+      {
+        "id": "historical-1983-163",
+        "name": "华山东道院",
+        "region": "陕西",
+        "type": "道观",
+        "status": "pending"
+      }
+    ]
   }
 };

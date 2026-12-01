@@ -102,7 +102,7 @@
 
   function templeCard(temple) {
     const image = templeImage(temple);
-    const names = temple.deities.map(id => deityMap.get(id)?.name).filter(Boolean).slice(0, 3);
+    const names = [...temple.deities.map(id => deityMap.get(id)?.name).filter(Boolean), ...(temple.unprofiledDeities || [])].slice(0, 3);
     return `<a class="temple-card ${image ? '' : 'no-photo'}" href="#temple/${esc(temple.id)}">${image ? `<div class="temple-image">${artImage(image)}<span class="location-chip">${esc(temple.city)}</span></div>` : `<div class="temple-card-location"><span>${esc(temple.city)}</span><span>${esc(temple.type || '旅行看庙')}</span></div>`}<div class="temple-copy"><h3>${esc(temple.name)}</h3><p>${esc(temple.summary)}</p><div class="deity-names">遇见 ${esc(names.join(' · '))}</div></div></a>`;
   }
 
@@ -362,7 +362,7 @@
   function templeResults() {
     const keyword = normalize(templeQuery);
     const results = data.temples.filter(temple => {
-      const text = normalize([temple.name,...(temple.aliases || []),temple.city,temple.summary,...temple.deities.flatMap(id => [deityMap.get(id)?.name,...(deityMap.get(id)?.aliases || [])])].join(' '));
+      const text = normalize([temple.name,...(temple.aliases || []),...(temple.unprofiledDeities || []),temple.city,temple.summary,...temple.deities.flatMap(id => [deityMap.get(id)?.name,...(deityMap.get(id)?.aliases || [])])].join(' '));
       return text.includes(keyword) && (templeRegion === '全部地区' || temple.region === templeRegion) && (templeType === '全部类型' || temple.type === templeType);
     });
     const halls = hallMatches(templeQuery);
@@ -377,14 +377,36 @@
     main.innerHTML = `<div class="container">
       <div class="page-intro"><div class="eyebrow">旅行看庙</div><h1>走到哪里，都多看懂一点。</h1><p>目前收录 ${data.temples.length} 处庙宇与圣地，分布于 ${regions.length} 个地区。这是一份持续补充的精选导览，重要寺观仍有缺漏，各寺观的供奉也未全部收录。</p></div>
       <div class="search-input-wrap"><span class="search-symbol"></span><input id="temple-search" type="search" value="${esc(templeQuery)}" placeholder="输入庙名、城市、殿名或主神" aria-label="搜索庙宇与殿名"></div>
-      <div class="temple-filters"><label>地区<select id="temple-region">${['全部地区',...regions].map(region => `<option ${region === templeRegion ? 'selected' : ''}>${esc(region)}</option>`).join('')}</select></label><label>类型<select id="temple-type">${['全部类型',...types].map(type => `<option ${type === templeType ? 'selected' : ''}>${esc(type)}</option>`).join('')}</select></label><a class="text-link" href="#halls">看不懂殿名？翻开殿堂手册</a></div>
+      <div class="temple-filters"><label>地区<select id="temple-region">${['全部地区',...regions].map(region => `<option ${region === templeRegion ? 'selected' : ''}>${esc(region)}</option>`).join('')}</select></label><label>类型<select id="temple-type">${['全部类型',...types].map(type => `<option ${type === templeType ? 'selected' : ''}>${esc(type)}</option>`).join('')}</select></label><a class="text-link" href="#coverage">查看逐项收录清单</a><a class="text-link" href="#halls">翻开殿名手册</a></div>
       <div id="temple-results">${templeResults()}</div>
-      <details class="coverage-note"><summary>收录范围、地区数量与已知缺口</summary><p>本页已收录 ${data.temples.length} 处，分布于 ${regions.length} 个地区。${types.map(type => esc(type) + ' ' + data.temples.filter(t => t.type === type).length + ' 处').join('；')}。这只是当前条目的统计，不是全国覆盖率。</p><p>${esc(data.templeCoverage?.limitation || '')}</p><p>尚待核验并补充的典型例子：${esc((data.templeCoverage?.pendingExamples || []).join('、'))}。这份缺口清单也未穷尽。</p><p>同一座庙宇中的“已关联人物”只列已有资料关联的对象，不等于完整供奉清单。殿名手册与认像线索可帮助继续查找，不能替代地方题牌、碑记和寺观资料。</p></details>
+      <details class="coverage-note"><summary>收录范围、地区数量与已知缺口</summary><p>本页已收录 ${data.temples.length} 处，分布于 ${regions.length} 个地区。${types.map(type => esc(type) + ' ' + data.temples.filter(t => t.type === type).length + ' 处').join('；')}。这只是当前条目的统计，不是全国覆盖率。</p><p>${esc(data.templeCoverage?.limitation || '')}</p><p>继续补充的典型例子：${esc((data.templeCoverage?.pendingExamples || []).join('、'))}。这份缺口清单也未穷尽。</p><p>同一座庙宇中的“已关联人物”只列已有资料关联的对象，不等于完整供奉清单。殿名手册与认像线索可帮助继续查找，不能替代地方题牌、碑记和寺观资料。</p></details>
       </div>`;
     const refresh = () => { document.querySelector('#temple-results').innerHTML = templeResults(); };
     document.querySelector('#temple-search').addEventListener('input', event => { templeQuery = event.target.value; refresh(); });
     document.querySelector('#temple-region').addEventListener('change', event => { templeRegion = event.target.value; refresh(); });
     document.querySelector('#temple-type').addEventListener('change', event => { templeType = event.target.value; refresh(); });
+  }
+
+  function renderCoverage() {
+    const baseline = data.templeBaseline;
+    if (!baseline) return renderMissing();
+    const labels = {guide:'有独立导览',area:'仅山域总览',pending:'待补导览'};
+    const counts = Object.fromEntries(Object.keys(labels).map(key => [key,baseline.records.filter(row => row.status === key).length]));
+    let query = '', status = '', region = '';
+    main.innerHTML = `<div class="container"><div class="page-intro"><div class="eyebrow">看庙资料 · 逐项对照</div><h1>哪些已经收录，哪些还要补？</h1><p>${esc(baseline.note)}</p><a class="text-link" href="${esc(baseline.source)}" target="_blank" rel="noopener noreferrer">对照历史名录原文</a></div>
+      <div class="coverage-stats">${Object.entries(labels).map(([key,label]) => `<div><strong>${counts[key]}</strong><span>${label}</span></div>`).join('')}</div>
+      <div class="search-input-wrap"><span class="search-symbol"></span><input id="coverage-search" type="search" placeholder="查寺观名称或地区，例如国清寺、玉泉寺" aria-label="搜索历史名录"></div>
+      <div class="temple-filters"><label>导览状态<select id="coverage-status"><option value="">全部状态</option>${Object.entries(labels).map(([key,label])=>`<option value="${key}">${label}</option>`).join('')}</select></label><label>地区<select id="coverage-region"><option value="">全部地区</option>${[...new Set(baseline.records.map(row=>row.region))].map(name=>`<option>${esc(name)}</option>`).join('')}</select></label><a class="text-link" href="#temples">返回全部旅行导览</a></div>
+      <p class="coverage-explainer">“独立导览”表示已有该寺观的单独介绍和出处；“仅山域总览”不会计入独立导览。两者均不代表已逐尊核实现场所有供奉。历史名单以外的寺观也在继续补充。</p><div id="coverage-results"></div></div>`;
+    function refresh() {
+      const rows=baseline.records.filter(row=>(!status || row.status===status)&&(!region || row.region===region)&&normalize(row.name+' '+row.region).includes(normalize(query)));
+      document.querySelector('#coverage-results').innerHTML=`<div class="results-head"><span>当前显示 ${rows.length} / ${baseline.records.length} 项</span><span>历史参照 · 非全国全集</span></div><div class="coverage-grid">${rows.map(row=>`<article class="coverage-item"><div><span class="card-label">${esc(row.region)} · ${esc(row.type)}</span><h3>${esc(row.name)}</h3><span class="coverage-status ${row.status}">${labels[row.status]}</span></div>${row.templeId?`<a class="text-link" href="#temple/${esc(row.templeId)}">${row.status==='area'?'阅读山域总览':'打开导览'}</a>`:`<a class="text-link" href="https://www.baidu.com/s?wd=${encodeURIComponent(row.name+' 官方 寺院') }" target="_blank" rel="noopener noreferrer">查公开资料</a>`}</article>`).join('')}</div>${rows.length?'':'<p class="empty-state">此名称不在这份历史名单中，可返回全部旅行导览继续查找。</p>'}`;
+    }
+    refresh();
+    document.querySelector('#coverage-search').addEventListener('input',event=>{query=event.target.value;refresh();});
+    document.querySelector('#coverage-status').addEventListener('change',event=>{status=event.target.value;refresh();});
+    document.querySelector('#coverage-region').addEventListener('change',event=>{region=event.target.value;refresh();});
+    document.title='逐项收录清单 · 神游';
   }
 
   function renderHalls() {
@@ -399,7 +421,7 @@
     const temple = templeMap.get(id);
     if (!temple) return renderMissing();
     const image = templeImage(temple);
-    main.innerHTML = `<div class="container">${breadcrumb([{href:'#temples',label:'旅行看庙'},{label:temple.name}])}<div class="temple-detail-hero">${image ? artImage(image, '', true) : '<div class="temple-fallback" style="height:100%"></div>'}<div class="temple-detail-title"><div class="eyebrow">${esc(temple.city)}</div><h1>${esc(temple.name)}</h1><p>${esc(temple.id === 'famen' ? '从舍利、地宫与碑刻，读懂一座寺院。' : '循着殿堂与题牌，认识这里的信仰。')}</p></div></div>${image ? imageCredit(image) : ''}<div class="temple-info-layout"><article><section class="detail-section"><h2>先读懂这座庙</h2><p>${esc(temple.summary)}</p></section>${temple.storyParagraphs ? `<section class="detail-section"><h2>${esc(temple.storyTitle)}</h2>${temple.storyParagraphs.map(p => `<p>${esc(p)}</p>`).join('')}</section>` : ''}<section class="detail-section"><h2>${esc(temple.deitySectionTitle || '已关联的神明与尊像')}</h2><p>${esc(temple.associationNote || '只列本图鉴已有资料关联的对象，不等于现场完整供奉清单。')}</p><div class="deity-grid">${temple.deities.map(id => deityCard(deityMap.get(id))).join('')}</div></section>${temple.nuance ? `<div class="nuance-box"><h3>把地方供奉看仔细</h3><p>${esc(temple.nuance)}</p></div>` : ''}<section class="detail-section"><h2>资料与进一步阅读</h2>${sourceList(temple.sources)}</section></article><aside class="temple-sidebar"><h3>走进殿堂的观察顺序</h3><ul class="identify-list">${temple.tips.map(tip => `<li>${esc(tip)}</li>`).join('')}</ul><a class="button small" href="#identify">打开神像辨认手册</a><a class="button small" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(temple.city + ' ' + temple.name)}" target="_blank" rel="noopener noreferrer">在地图上查看</a></aside></div></div>`;
+    main.innerHTML = `<div class="container">${breadcrumb([{href:'#temples',label:'旅行看庙'},{label:temple.name}])}<div class="temple-detail-hero">${image ? artImage(image, '', true) : '<div class="temple-fallback" style="height:100%"></div>'}<div class="temple-detail-title"><div class="eyebrow">${esc(temple.city)}</div><h1>${esc(temple.name)}</h1><p>${esc(temple.id === 'famen' ? '从舍利、地宫与碑刻，读懂一座寺院。' : '循着殿堂与题牌，认识这里的信仰。')}</p></div></div>${image ? imageCredit(image) : ''}<div class="temple-info-layout"><article><section class="detail-section"><h2>先读懂这座庙</h2><p>${esc(temple.summary)}</p></section>${temple.storyParagraphs ? `<section class="detail-section"><h2>${esc(temple.storyTitle)}</h2>${temple.storyParagraphs.map(p => `<p>${esc(p)}</p>`).join('')}</section>` : ''}<section class="detail-section"><h2>${esc(temple.deitySectionTitle || '已关联的神明与尊像')}</h2><p>${esc(temple.associationNote || '只列本图鉴已有资料关联的对象，不等于现场完整供奉清单。')}</p><div class="deity-grid">${temple.deities.map(id => deityCard(deityMap.get(id))).join('')}</div>${temple.unprofiledDeities?.length ? `<div class="nuance-box"><h3>相关祖师、尊像与故事人物</h3><p>${temple.unprofiledDeities.map(esc).join('、')}</p><p>各名称的关联见上方故事与说明；其中有祖师纪念、文物题材及传说角色，独立人物图鉴尚待补充。</p></div>` : ''}</section>${temple.nuance ? `<div class="nuance-box"><h3>把地方供奉看仔细</h3><p>${esc(temple.nuance)}</p></div>` : ''}<section class="detail-section"><h2>资料与进一步阅读</h2>${sourceList(temple.sources)}</section></article><aside class="temple-sidebar"><h3>走进殿堂的观察顺序</h3><ul class="identify-list">${temple.tips.map(tip => `<li>${esc(tip)}</li>`).join('')}</ul><a class="button small" href="#identify">打开神像辨认手册</a><a class="button small" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(temple.city + ' ' + temple.name)}" target="_blank" rel="noopener noreferrer">在地图上查看</a></aside></div></div>`;
     document.title = `${temple.name} · 神游看庙指南`;
   }
 
@@ -569,7 +591,7 @@
     const artDialog = document.querySelector('#art-dialog');
     if (artDialog.open) artDialog.close();
     const [page = 'home', id] = location.hash.slice(1).split('/');
-    const activeNav = ({deity:'atlas',identify:'atlas',temple:'temples',halls:'temples',texts:'learn',article:'learn'})[page] || page || 'home';
+    const activeNav = ({deity:'atlas',identify:'atlas',temple:'temples',coverage:'temples',halls:'temples',texts:'learn',article:'learn'})[page] || page || 'home';
     document.querySelectorAll('[data-nav]').forEach(link => {
       link.classList.toggle('active', link.dataset.nav === activeNav);
       if (link.dataset.nav === activeNav) link.setAttribute('aria-current','page');
@@ -581,6 +603,7 @@
     else if (page === 'deity') renderDeity(id);
     else if (page === 'relations') renderRelations(id);
     else if (page === 'temples') renderTemples();
+    else if (page === 'coverage') renderCoverage();
     else if (page === 'halls') renderHalls();
     else if (page === 'texts') renderTexts();
     else if (page === 'temple') renderTemple(id);
